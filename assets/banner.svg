@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Hamid Yarali — Researcher and Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="0.55" stop-color="#0F2A5C"/>
+      <stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#60A5FA" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#93C5FD"/>
+      <stop offset="1" stop-color="#60A5FA" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="hex" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#1E3A8A"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.05"/>
+    </pattern>
+    <clipPath id="r"><rect width="1280" height="320" rx="18"/></clipPath>
+    <style>
+      .t{font-family:'Segoe UI',Inter,'Helvetica Neue',Arial,sans-serif}
+      .name{font-size:68px;font-weight:800;fill:#FFFFFF;letter-spacing:1px}
+      .role{font-size:26px;font-weight:600;fill:#93C5FD}
+      .tags{font-size:16px;font-weight:600;fill:#CBD5E1;letter-spacing:1.5px}
+      .fade{animation:fade 1.4s ease-out both}
+      .d2{animation-delay:.35s}.d3{animation-delay:.7s}
+      @keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+      .pulse{animation:pulse 2.6s ease-in-out infinite}
+      @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+      .scan{animation:scan 5s linear infinite}
+      @keyframes scan{from{transform:translateX(-400px)}to{transform:translateX(1300px)}}
+      .spin{transform-origin:1060px 160px;animation:spin 40s linear infinite}
+      @keyframes spin{to{transform:rotate(360deg)}}
+    </style>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="1280" height="320" fill="url(#bg)"/>
+    <rect width="1280" height="320" fill="url(#grid)"/>
+    <rect class="scan" x="0" y="0" width="300" height="2" fill="url(#line)"/>
+    <rect class="scan" x="0" y="318" width="300" height="2" fill="url(#line)" style="animation-delay:2.5s"/>
+
+    <!-- network emblem -->
+    <g class="spin" fill="none" stroke="#93C5FD" stroke-opacity="0.35">
+      <circle cx="1060" cy="160" r="118" stroke-dasharray="4 10"/>
+      <circle cx="1060" cy="160" r="86"/>
+    </g>
+    <g stroke="#60A5FA" stroke-opacity="0.55" stroke-width="1.5">
+      <line x1="1060" y1="160" x2="1150" y2="88"/><line x1="1060" y1="160" x2="1168" y2="196"/>
+      <line x1="1060" y1="160" x2="1090" y2="268"/><line x1="1060" y1="160" x2="962" y2="236"/>
+      <line x1="1060" y1="160" x2="958" y2="92"/><line x1="1060" y1="160" x2="1040" y2="46"/>
+      <line x1="1150" y1="88" x2="1168" y2="196"/><line x1="962" y1="236" x2="1090" y2="268"/>
+      <line x1="958" y1="92" x2="1040" y2="46"/>
+    </g>
+    <g fill="#BFDBFE">
+      <circle class="pulse" cx="1150" cy="88" r="6"/>
+      <circle class="pulse" cx="1168" cy="196" r="5" style="animation-delay:.4s"/>
+      <circle class="pulse" cx="1090" cy="268" r="6" style="animation-delay:.8s"/>
+      <circle class="pulse" cx="962" cy="236" r="5" style="animation-delay:1.2s"/>
+      <circle class="pulse" cx="958" cy="92" r="6" style="animation-delay:1.6s"/>
+      <circle class="pulse" cx="1040" cy="46" r="5" style="animation-delay:2s"/>
+    </g>
+    <polygon points="1060,108 1105,134 1105,186 1060,212 1015,186 1015,134" fill="url(#hex)" stroke="#BFDBFE" stroke-width="2"/>
+    <text x="1060" y="172" text-anchor="middle" class="t" style="font-size:34px;font-weight:800;fill:#FFFFFF">HY</text>
+
+    <!-- text -->
+    <g class="t">
+      <text x="72" y="140" class="name fade">Hamid Yarali</text>
+      <text x="74" y="186" class="role fade d2">Researcher &amp; Engineer</text>
+      <text x="74" y="232" class="tags fade d3">AI · CYBERSECURITY · NETWORKS · QUANTUM · ELECTRICAL · MECHANICAL</text>
+    </g>
+    <rect x="74" y="252" width="120" height="4" rx="2" fill="#3B82F6" class="fade d3"/>
+  </g>
+</svg>

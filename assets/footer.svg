@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="140" viewBox="0 0 1280 140" role="img" aria-label="Thanks for visiting">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1D4ED8"/><stop offset="0.5" stop-color="#0F2A5C"/><stop offset="1" stop-color="#0B1220"/>
+    </linearGradient>
+    <style>
+      .w{animation:w 8s ease-in-out infinite alternate}
+      @keyframes w{from{transform:translateX(0)}to{transform:translateX(-80px)}}
+      .t{font-family:'Segoe UI',Inter,Arial,sans-serif;font-size:18px;font-weight:600;fill:#E2E8F0;letter-spacing:1px}
+    </style>
+  </defs>
+  <path class="w" d="M0 40 C 200 0, 400 80, 640 40 S 1080 0, 1360 40 V140 H0 Z" fill="#1E3A8A" opacity="0.45"/>
+  <path d="M0 60 C 240 20, 420 100, 660 60 S 1060 20, 1280 60 V140 H0 Z" fill="url(#g)"/>
+  <text x="640" y="112" text-anchor="middle" class="t">Thanks for visiting  ·  ممنون از بازدید شما  ·  感谢访问  ·  Спасибо за визит</text>
+</svg>
