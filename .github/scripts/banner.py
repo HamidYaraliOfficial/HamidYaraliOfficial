@@ -107,7 +107,7 @@ def render(stats):
                  f'<rect class="b" x="{cx}" y="{cy}" width="{cw}" height="{ch}" rx="14" fill="url(#card)" stroke="#1E3A8A" stroke-width="1.5" style="animation-delay:{i}s"/>'
                  f'<circle class="ic" cx="{cx + 32}" cy="{cy + ch / 2}" r="20" fill="#1E3A8A" style="animation-delay:{i}s"/>'
                  f'<g transform="translate({cx + 20} {cy + ch / 2 - 12})" fill="none" stroke="#E0F2FE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">{ICONS[ic]}</g>'
-                 f'<text x="{cx + 62}" y="{cy + 29}" font-size="15" font-weight="700" fill="#FFFFFF">{title}</text>'
+                 f'<text x="{cx + 62}" y="{cy + 29}" font-size="{13 if len(title) > 16 else 15}" font-weight="700" fill="#FFFFFF">{title}</text>'
                  f'<text x="{cx + 62}" y="{cy + 48}" font-size="11" font-weight="600" fill="#94A3B8">{sub}</text></g>')
 
     # emblem: atom with orbiting electrons around HY hexagon
@@ -129,8 +129,8 @@ def render(stats):
     for i, (label, val) in enumerate(items):
         x = sx + i * (sw + 12)
         o.append(f'<g class="in" style="animation-delay:{.9 + i * .1:.1f}s"><rect x="{x}" y="{sy}" width="{sw}" height="50" rx="12" fill="#0B1530" stroke="#1E3A8A"/>'
-                 f'<text class="num" x="{x + 18}" y="{sy + 33}" font-size="24" font-weight="800" fill="#FFFFFF" style="animation-delay:{i * .5}s">{fmt(val)}</text>'
-                 f'<text x="{x + sw - 16}" y="{sy + 31}" text-anchor="end" font-size="12" font-weight="700" fill="#93C5FD" letter-spacing=".6">{label.upper()}</text></g>')
+                 f'<text class="num" x="{x + sw / 2}" y="{sy + 25}" text-anchor="middle" font-size="22" font-weight="800" fill="#FFFFFF" style="animation-delay:{i * .5}s">{fmt(val)}</text>'
+                 f'<text x="{x + sw / 2}" y="{sy + 42}" text-anchor="middle" font-size="10.5" font-weight="700" fill="#93C5FD" letter-spacing="1.2">{label.upper()}</text></g>')
 
     # technology ticker
     o.append('<rect x="0" y="448" width="1280" height="52" fill="#030814" fill-opacity=".75"/><rect x="0" y="448" width="1280" height="1" fill="#1E3A8A"/>')
