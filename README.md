@@ -933,12 +933,10 @@ Self-hosted бот, отслеживающий ленты по безопасн�
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=HamidYaraliOfficial&show_icons=true&include_all_commits=true&rank_icon=github&ring_color=2563EB&bg_color=0F172A&title_color=60A5FA&icon_color=3B82F6&text_color=CBD5E1&border_color=1E3A8A&border_radius=12" alt="stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=HamidYaraliOfficial&show_icons=true&rank_icon=github&ring_color=2563EB&bg_color=0F172A&title_color=60A5FA&icon_color=3B82F6&text_color=CBD5E1&border_color=1E3A8A&border_radius=12" alt="stats"/>
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HamidYaraliOfficial&layout=compact&langs_count=12&bg_color=0F172A&title_color=60A5FA&icon_color=3B82F6&text_color=CBD5E1&border_color=1E3A8A&border_radius=12" alt="top languages"/>
 
 <img src="https://streak-stats.demolab.com?user=HamidYaraliOfficial&background=0F172A&border=1E3A8A&stroke=1E3A8A&ring=2563EB&fire=60A5FA&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=93C5FD&sideLabels=93C5FD&dates=94A3B8&border_radius=12" alt="streak"/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=HamidYaraliOfficial&theme=nord&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="trophies"/>
 
 </div>
 
