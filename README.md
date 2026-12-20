@@ -16,7 +16,7 @@
   <a href="https://github.com/HamidYaraliOfficial?tab=repositories"><img alt="stat:repos" src="https://img.shields.io/badge/Public%20repos-418-2563EB?style=for-the-badge&logo=github&logoColor=white&labelColor=1E293B"/></a>
   <a href="https://github.com/HamidYaraliOfficial?tab=repositories&sort=stargazers"><img alt="stat:stars" src="https://img.shields.io/badge/Total%20stars-492-2563EB?style=for-the-badge&logo=githubsponsors&logoColor=white&labelColor=1E293B"/></a>
   <img alt="stat:forks" src="https://img.shields.io/badge/Forks-22-2563EB?style=for-the-badge&logo=git&logoColor=white&labelColor=1E293B"/>
-  <img alt="stat:contributions" src="https://img.shields.io/badge/Contributions%20%281y%29-2039-2563EB?style=for-the-badge&logo=github&logoColor=white&labelColor=1E293B"/>
+  <img alt="stat:contributions" src="https://img.shields.io/badge/Contributions%20%281y%29-2042-2563EB?style=for-the-badge&logo=github&logoColor=white&labelColor=1E293B"/>
   <img alt="stat:languages" src="https://img.shields.io/badge/Languages-17-2563EB?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=1E293B"/>
   <img src="https://komarev.com/ghpvc/?username=HamidYaraliOfficial&label=Profile%20views&color=2563EB&labelColor=1E293B&style=for-the-badge&abbreviated=true" alt="views"/>
 </p>
