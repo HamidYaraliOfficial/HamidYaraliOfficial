@@ -917,7 +917,14 @@ Self-hosted бот, отслеживающий ленты по безопасн�
 <p align="center"><sub>Updated automatically · به‌روزرسانی خودکار · 自动更新 · Обновляется автоматически</sub></p>
 
 <!-- RECENT:START -->
-
+| Repository | Description | Language | Stars | Updated |
+|---|---|---|---|---|
+| [IoT-sensor-integrity-mentor-kit](https://github.com/HamidYaraliOfficial/IoT-sensor-integrity-mentor-kit) | Comprehensive Persian mentor training and practical implementation toolkit for intelligent IoT sensor data… | `Python` | ⭐ 0 | 2026-12-20 |
+| [DOC-MASTER-BLUE-1.0.0-](https://github.com/HamidYaraliOfficial/DOC-MASTER-BLUE-1.0.0-) | DOC MASTER BLUE 1.0.0  — | `JavaScript` | ⭐ 0 | 2026-12-20 |
+| [Lumos-AR](https://github.com/HamidYaraliOfficial/Lumos-AR) | Move light between lamps with your hands on Meta Quest 3. Built with OpenXR, C++ and Java. Includes simulat… | `C++` | ⭐ 2 | 2026-12-19 |
+| [FARMING-WORLD-3D](https://github.com/HamidYaraliOfficial/FARMING-WORLD-3D) | FARMING WORLD 3D | `JavaScript` | ⭐ 0 | 2026-12-19 |
+| [FarmingWorld3D-v1](https://github.com/HamidYaraliOfficial/FarmingWorld3D-v1) | FarmingWorld3D-1.0.0 | `JavaScript` | ⭐ 0 | 2026-12-19 |
+| [QR-MASTER-BLUE](https://github.com/HamidYaraliOfficial/QR-MASTER-BLUE) | Scan. Create. Manage. Stay safe. · اسکن کن، بساز، مدیریت کن، ایمن بمان. | `Python` | ⭐ 0 | 2026-12-18 |
 <!-- RECENT:END -->
 
 <img src="https://raw.githubusercontent.com/HamidYaraliOfficial/HamidYaraliOfficial/main/assets/divider.svg" width="100%" alt=""/>
