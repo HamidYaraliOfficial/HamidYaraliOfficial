@@ -222,7 +222,6 @@ A self-hosted bot that watches security, vulnerability and threat-research feeds
 
 <img src="https://streak-stats.demolab.com?user=HamidYaraliOfficial&hide_border=true&background=0D1117&ring=F2C94C&fire=F2C94C&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=F2C94C&sideLabels=F2C94C&dates=8B949E" alt="Contribution streak"/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=HamidYaraliOfficial&bg_color=0D1117&color=E6EDF3&line=F2C94C&point=FFFFFF&area=true&area_color=F2C94C&hide_border=true&custom_title=Contribution%20activity" alt="Contribution graph"/>
 
 </div>
 
