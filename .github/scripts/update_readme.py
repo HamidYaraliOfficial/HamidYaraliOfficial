@@ -1,10 +1,12 @@
-"""Refresh the live numbers and the recent-activity list in every README*.md.
+"""Hourly: write stats.json (live badges), regenerate assets/banner.svg, refresh recent activity in README*.md.
 
-Run by .github/workflows/update-readme.yml (daily). Needs GITHUB_TOKEN.
+Run hourly by .github/workflows/live-stats.yml. Needs GITHUB_TOKEN.
 Numbers live in shields badges tagged alt="stat:<key>"; the activity list sits
 between <!-- RECENT:START --> and <!-- RECENT:END -->.
 """
-import glob, json, os, re, urllib.request
+import glob, json, os, re, sys, urllib.request
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from banner import render
 
 USER = "HamidYaraliOfficial"
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
@@ -65,6 +67,8 @@ if __name__ == "__main__":
     assert apply(sample, {"repos": 418}, []).count("-418-1F6FEB") == 1
     stats, recent = collect()
     print(stats)
+    json.dump(stats, open("stats.json", "w"), indent=2)  # read live by the shields badges
+    open("assets/banner.svg", "w", encoding="utf-8").write(render(stats))
     for path in glob.glob("README*.md"):
         old = open(path, encoding="utf-8").read()
         new = apply(old, stats, recent)

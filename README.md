@@ -12,13 +12,13 @@
   <a href="https://www.instagram.com/hamidyaraliofficial"><img src="https://img.shields.io/badge/Instagram-hamidyaraliofficial-2563EB?style=for-the-badge&logo=instagram&logoColor=white&labelColor=1E293B" alt="Instagram"/></a>
 </p>
 <p>
-  <a href="https://github.com/HamidYaraliOfficial?tab=followers"><img alt="stat:followers" src="https://img.shields.io/badge/Followers-14-2563EB?style=for-the-badge&logo=github&logoColor=white&labelColor=1E293B"/></a>
-  <a href="https://github.com/HamidYaraliOfficial?tab=repositories"><img alt="stat:repos" src="https://img.shields.io/badge/Public%20repos-418-2563EB?style=for-the-badge&logo=github&logoColor=white&labelColor=1E293B"/></a>
-  <a href="https://github.com/HamidYaraliOfficial?tab=repositories&sort=stargazers"><img alt="stat:stars" src="https://img.shields.io/badge/Total%20stars-492-2563EB?style=for-the-badge&logo=githubsponsors&logoColor=white&labelColor=1E293B"/></a>
-  <img alt="stat:forks" src="https://img.shields.io/badge/Forks-22-2563EB?style=for-the-badge&logo=git&logoColor=white&labelColor=1E293B"/>
-  <img alt="stat:contributions" src="https://img.shields.io/badge/Contributions%20%281y%29-2042-2563EB?style=for-the-badge&logo=github&logoColor=white&labelColor=1E293B"/>
-  <img alt="stat:languages" src="https://img.shields.io/badge/Languages-17-2563EB?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=1E293B"/>
-  <img src="https://komarev.com/ghpvc/?username=HamidYaraliOfficial&label=Profile%20views&color=2563EB&labelColor=1E293B&style=for-the-badge&abbreviated=true" alt="views"/>
+  <a href="https://github.com/HamidYaraliOfficial?tab=followers"><img src="https://img.shields.io/github/followers/HamidYaraliOfficial?label=Followers&style=for-the-badge&logo=github&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=1800" alt="Followers"/></a>
+  <a href="https://github.com/HamidYaraliOfficial?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FHamidYaraliOfficial%2FHamidYaraliOfficial%2Fmain%2Fstats.json&query=%24.repos&label=Public%20repos&style=for-the-badge&logo=github&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=1800" alt="Public repos"/></a>
+  <a href="https://github.com/HamidYaraliOfficial?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/HamidYaraliOfficial?label=Total%20stars&style=for-the-badge&logo=githubsponsors&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=1800" alt="Total stars"/></a>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FHamidYaraliOfficial%2FHamidYaraliOfficial%2Fmain%2Fstats.json&query=%24.forks&label=Forks&style=for-the-badge&logo=git&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=1800" alt="Forks"/>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FHamidYaraliOfficial%2FHamidYaraliOfficial%2Fmain%2Fstats.json&query=%24.contributions&label=Contributions%20%281y%29&style=for-the-badge&logo=github&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=1800" alt="Contributions (1y)"/>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FHamidYaraliOfficial%2FHamidYaraliOfficial%2Fmain%2Fstats.json&query=%24.languages&label=Languages&style=for-the-badge&logo=codeforces&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=1800" alt="Languages"/>
+  <img src="https://komarev.com/ghpvc/?username=HamidYaraliOfficial&label=Profile%20views&color=2563EB&style=for-the-badge&abbreviated=true" alt="views"/>
 </p>
 
 </div>
@@ -131,18 +131,18 @@ A self-hosted bot that watches security, vulnerability and threat-research feeds
 <summary><b>🛡️ Cybersecurity & 🌐 Networking</b></summary>
 <br/>
 
-| Project | What it does | Stack |
-|---|---|---|
-| [Mini NIDS](https://github.com/HamidYaraliOfficial/Mini-NIDS-Network-Intrusion-Detection-System) | Signature-based intrusion detection: sensors, live traffic and port-scan, brute-force and flood rules | `Java · Swing` |
-| [IoT Sensor Integrity Kit](https://github.com/HamidYaraliOfficial/IoT-sensor-integrity-mentor-kit) | Training and implementation toolkit for detecting tampered IoT sensor data | `Python` |
-| [NetGuard360](https://github.com/HamidYaraliOfficial/NetGuard360) | Real-time network monitoring, diagnostics and logging | `Python · PyQt6` |
-| [PortScanner](https://github.com/HamidYaraliOfficial/PortScanner) | Port scanner with service detection, banner grabbing and scan history | `Python · PyQt6` |
-| [PortGuard](https://github.com/HamidYaraliOfficial/PortGuard) | Open-port detection, traffic analysis and suspicious-activity alerts | `Python · Scapy` |
-| [Wi-Fi Network Monitor](https://github.com/HamidYaraliOfficial/Wi-Fi-Network-Monitor) | Real-time Wi-Fi network monitoring | `Python · PyQt6` |
-| [WiFiMapper](https://github.com/HamidYaraliOfficial/WiFiMapper) | Wi-Fi scanning, heatmaps, channel optimization and interference detection | `Python · PyQt6` |
-| [BandwidthBuddy](https://github.com/HamidYaraliOfficial/BandwidthBuddy) | Per-application bandwidth monitoring and limiting | `Python · PyQt6` |
-| [NetPing](https://github.com/HamidYaraliOfficial/NetPing) | Server uptime, latency, jitter and packet-loss tracking | `Python · PyQt6` |
-| [NetBridge](https://github.com/HamidYaraliOfficial/NetBridge) | Network management suite: diagnostics, optimization, simulation | `Python · PyQt6` |
+| Project | What it does | Stack | ⭐ |
+|---|---|---|---|
+| [Mini NIDS](https://github.com/HamidYaraliOfficial/Mini-NIDS-Network-Intrusion-Detection-System) | Signature-based intrusion detection: sensors, live traffic and port-scan, brute-force and flood rules | `Java · Swing` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Mini-NIDS-Network-Intrusion-Detection-System?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [IoT Sensor Integrity Kit](https://github.com/HamidYaraliOfficial/IoT-sensor-integrity-mentor-kit) | Training and implementation toolkit for detecting tampered IoT sensor data | `Python` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/IoT-sensor-integrity-mentor-kit?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [NetGuard360](https://github.com/HamidYaraliOfficial/NetGuard360) | Real-time network monitoring, diagnostics and logging | `Python · PyQt6` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/NetGuard360?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [PortScanner](https://github.com/HamidYaraliOfficial/PortScanner) | Port scanner with service detection, banner grabbing and scan history | `Python · PyQt6` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/PortScanner?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [PortGuard](https://github.com/HamidYaraliOfficial/PortGuard) | Open-port detection, traffic analysis and suspicious-activity alerts | `Python · Scapy` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/PortGuard?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Wi-Fi Network Monitor](https://github.com/HamidYaraliOfficial/Wi-Fi-Network-Monitor) | Real-time Wi-Fi network monitoring | `Python · PyQt6` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Wi-Fi-Network-Monitor?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [WiFiMapper](https://github.com/HamidYaraliOfficial/WiFiMapper) | Wi-Fi scanning, heatmaps, channel optimization and interference detection | `Python · PyQt6` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/WiFiMapper?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [BandwidthBuddy](https://github.com/HamidYaraliOfficial/BandwidthBuddy) | Per-application bandwidth monitoring and limiting | `Python · PyQt6` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/BandwidthBuddy?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [NetPing](https://github.com/HamidYaraliOfficial/NetPing) | Server uptime, latency, jitter and packet-loss tracking | `Python · PyQt6` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/NetPing?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [NetBridge](https://github.com/HamidYaraliOfficial/NetBridge) | Network management suite: diagnostics, optimization, simulation | `Python · PyQt6` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/NetBridge?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
 
 </details>
 
@@ -150,16 +150,16 @@ A self-hosted bot that watches security, vulnerability and threat-research feeds
 <summary><b>🤖 AI, research & productivity</b></summary>
 <br/>
 
-| Project | What it does | Stack |
-|---|---|---|
-| [Portable AI Studio](https://github.com/HamidYaraliOfficial/Portable-AI-Studio) | Offline studio for Stable Diffusion, LLM chat, Whisper and TTS | `JavaScript` |
-| [Open Dots](https://github.com/HamidYaraliOfficial/Open-Dots-Open-Source-Personal-AI-Agent-Workspace) | Open-source personal AI agent workspace | `Python` |
-| [NEXUS](https://github.com/HamidYaraliOfficial/NEXUS-AI-Powered-Local-System-Command-Center) | AI-powered, local-first system command center | `TypeScript` |
-| [Offline PDF AI Summarizer](https://github.com/HamidYaraliOfficial/Offline-PDF-AI-Summarizer-v0) | Summarizes PDFs with a local GGUF model, without the cloud | `Python` |
-| [Academic Paper Finder](https://github.com/HamidYaraliOfficial/Academic-Paper-Finder-Downloader) | Finds, verifies and legally downloads full texts of references | `Python` |
-| [ScholarBot](https://github.com/HamidYaraliOfficial/ScholarBot-bilingual-scientific-article-bot-for-Bale-v2) | Bilingual scientific-article search bot | `Python` |
-| [ProjectSaz](https://github.com/HamidYaraliOfficial/ProjectSaz-Smart-Word-PDF-to-Microsoft-Project-MSPDI-XML-Converter) | Word/PDF → Microsoft Project (MSPDI XML) with WBS and Persian support | `Python` |
-| [Task Manager](https://github.com/HamidYaraliOfficial/Task-Manager-Multilingual-Desktop-Task) | Multilingual desktop task organizer with recurring tasks | `Python · PyQt6 · SQLite` |
+| Project | What it does | Stack | ⭐ |
+|---|---|---|---|
+| [Portable AI Studio](https://github.com/HamidYaraliOfficial/Portable-AI-Studio) | Offline studio for Stable Diffusion, LLM chat, Whisper and TTS | `JavaScript` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Portable-AI-Studio?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Open Dots](https://github.com/HamidYaraliOfficial/Open-Dots-Open-Source-Personal-AI-Agent-Workspace) | Open-source personal AI agent workspace | `Python` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Open-Dots-Open-Source-Personal-AI-Agent-Workspace?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [NEXUS](https://github.com/HamidYaraliOfficial/NEXUS-AI-Powered-Local-System-Command-Center) | AI-powered, local-first system command center | `TypeScript` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/NEXUS-AI-Powered-Local-System-Command-Center?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Offline PDF AI Summarizer](https://github.com/HamidYaraliOfficial/Offline-PDF-AI-Summarizer-v0) | Summarizes PDFs with a local GGUF model, without the cloud | `Python` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Offline-PDF-AI-Summarizer-v0?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Academic Paper Finder](https://github.com/HamidYaraliOfficial/Academic-Paper-Finder-Downloader) | Finds, verifies and legally downloads full texts of references | `Python` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Academic-Paper-Finder-Downloader?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [ScholarBot](https://github.com/HamidYaraliOfficial/ScholarBot-bilingual-scientific-article-bot-for-Bale-v2) | Bilingual scientific-article search bot | `Python` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/ScholarBot-bilingual-scientific-article-bot-for-Bale-v2?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [ProjectSaz](https://github.com/HamidYaraliOfficial/ProjectSaz-Smart-Word-PDF-to-Microsoft-Project-MSPDI-XML-Converter) | Word/PDF → Microsoft Project (MSPDI XML) with WBS and Persian support | `Python` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/ProjectSaz-Smart-Word-PDF-to-Microsoft-Project-MSPDI-XML-Converter?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Task Manager](https://github.com/HamidYaraliOfficial/Task-Manager-Multilingual-Desktop-Task) | Multilingual desktop task organizer with recurring tasks | `Python · PyQt6 · SQLite` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Task-Manager-Multilingual-Desktop-Task?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
 
 </details>
 
@@ -167,19 +167,19 @@ A self-hosted bot that watches security, vulnerability and threat-research feeds
 <summary><b>📱 Android apps, 🥽 XR & 🎮 games</b></summary>
 <br/>
 
-| Project | What it does | Stack |
-|---|---|---|
-| [VAULT BLUE](https://github.com/HamidYaraliOfficial/VAULT-BLUE) | Offline encrypted password manager and secure vault | `Android` |
-| [File Master Blue](https://github.com/HamidYaraliOfficial/File-Master-Blue) | Offline-first, privacy-first file manager | `Android` |
-| [QR Master Blue](https://github.com/HamidYaraliOfficial/QR-MASTER-BLUE-v1) | Offline QR and barcode scanner and generator with link safety checks | `Python` |
-| [DakhloKharj](https://github.com/HamidYaraliOfficial/DakhloKharj) | Offline personal-finance manager, Persian/RTL first | `Android` |
-| [KomakHamrah](https://github.com/HamidYaraliOfficial/KomakHamrah-) | Offline Persian first-aid and emergency guide: no permissions, no trackers | `Android` |
-| [Lumos AR](https://github.com/HamidYaraliOfficial/Lumos-AR) | Move light between lamps with your hands on Meta Quest 3 | `C++ · OpenXR` |
-| [Chistan](https://github.com/HamidYaraliOfficial/Chistan) | Persian and English crossword game | `JavaScript` |
-| [Iran Basketball Pro](https://github.com/HamidYaraliOfficial/Iran-Basketball-Pro-v0) | Offline 5-on-5 basketball: league, cup, career, club management | `JavaScript` |
-| [My Supermarket](https://github.com/HamidYaraliOfficial/My-Supermarket-play-v1) | 3D supermarket simulator and retail tycoon | `JavaScript` |
-| [Interactive Globe](https://github.com/HamidYaraliOfficial/Interactive-Globe-Earth) | Spinnable 3D globe with relief maps of countries and regions | `Three.js` |
-| [Storm Run](https://github.com/HamidYaraliOfficial/storm-run) | Steer a fishing boat through a night storm in the browser | `Three.js` |
+| Project | What it does | Stack | ⭐ |
+|---|---|---|---|
+| [VAULT BLUE](https://github.com/HamidYaraliOfficial/VAULT-BLUE) | Offline encrypted password manager and secure vault | `Android` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/VAULT-BLUE?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [File Master Blue](https://github.com/HamidYaraliOfficial/File-Master-Blue) | Offline-first, privacy-first file manager | `Android` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/File-Master-Blue?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [QR Master Blue](https://github.com/HamidYaraliOfficial/QR-MASTER-BLUE-v1) | Offline QR and barcode scanner and generator with link safety checks | `Python` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/QR-MASTER-BLUE-v1?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [DakhloKharj](https://github.com/HamidYaraliOfficial/DakhloKharj) | Offline personal-finance manager, Persian/RTL first | `Android` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/DakhloKharj?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [KomakHamrah](https://github.com/HamidYaraliOfficial/KomakHamrah-) | Offline Persian first-aid and emergency guide: no permissions, no trackers | `Android` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/KomakHamrah-?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Lumos AR](https://github.com/HamidYaraliOfficial/Lumos-AR) | Move light between lamps with your hands on Meta Quest 3 | `C++ · OpenXR` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Lumos-AR?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Chistan](https://github.com/HamidYaraliOfficial/Chistan) | Persian and English crossword game | `JavaScript` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Chistan?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Iran Basketball Pro](https://github.com/HamidYaraliOfficial/Iran-Basketball-Pro-v0) | Offline 5-on-5 basketball: league, cup, career, club management | `JavaScript` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Iran-Basketball-Pro-v0?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [My Supermarket](https://github.com/HamidYaraliOfficial/My-Supermarket-play-v1) | 3D supermarket simulator and retail tycoon | `JavaScript` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/My-Supermarket-play-v1?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Interactive Globe](https://github.com/HamidYaraliOfficial/Interactive-Globe-Earth) | Spinnable 3D globe with relief maps of countries and regions | `Three.js` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Interactive-Globe-Earth?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Storm Run](https://github.com/HamidYaraliOfficial/storm-run) | Steer a fishing boat through a night storm in the browser | `Three.js` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/storm-run?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
 
 </details>
 
@@ -187,15 +187,15 @@ A self-hosted bot that watches security, vulnerability and threat-research feeds
 <summary><b>💬 Bots & 🎨 web UI</b></summary>
 <br/>
 
-| Project | What it does | Stack |
-|---|---|---|
-| [Telegram Bot Builder](https://github.com/HamidYaraliOfficial/Telegram-Bot-Builder) | Create and manage Telegram bots from templates, in four languages | `Python` |
-| [Multilingual Channel Bot](https://github.com/HamidYaraliOfficial/Multilingual-Telegram-Bot-for-Channel-Management) | Multilingual Telegram channel management | `PHP` |
-| [Bale Download Hub](https://github.com/HamidYaraliOfficial/BALE-DOWNLOAD-HUB) | Download → verify → publish to a Bale channel → clean up | `Python` |
-| [3D Image Slider](https://github.com/HamidYaraliOfficial/3d-image-slider) | Interactive 3D image slider | `JS · CSS` |
-| [World Map](https://github.com/HamidYaraliOfficial/World-Map) | Interactive SVG world map | `HTML · JS` |
-| [Iran Map](https://github.com/HamidYaraliOfficial/Iran-map) | Interactive SVG map of Iran | `HTML · JS` |
-| [EagleSpace 404 Pages](https://github.com/HamidYaraliOfficial/EagleSpace-404-Pages) | A collection of creative 404 pages | `HTML · CSS` |
+| Project | What it does | Stack | ⭐ |
+|---|---|---|---|
+| [Telegram Bot Builder](https://github.com/HamidYaraliOfficial/Telegram-Bot-Builder) | Create and manage Telegram bots from templates, in four languages | `Python` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Telegram-Bot-Builder?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Multilingual Channel Bot](https://github.com/HamidYaraliOfficial/Multilingual-Telegram-Bot-for-Channel-Management) | Multilingual Telegram channel management | `PHP` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Multilingual-Telegram-Bot-for-Channel-Management?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Bale Download Hub](https://github.com/HamidYaraliOfficial/BALE-DOWNLOAD-HUB) | Download → verify → publish to a Bale channel → clean up | `Python` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/BALE-DOWNLOAD-HUB?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [3D Image Slider](https://github.com/HamidYaraliOfficial/3d-image-slider) | Interactive 3D image slider | `JS · CSS` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/3d-image-slider?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [World Map](https://github.com/HamidYaraliOfficial/World-Map) | Interactive SVG world map | `HTML · JS` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/World-Map?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Iran Map](https://github.com/HamidYaraliOfficial/Iran-map) | Interactive SVG map of Iran | `HTML · JS` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Iran-map?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [EagleSpace 404 Pages](https://github.com/HamidYaraliOfficial/EagleSpace-404-Pages) | A collection of creative 404 pages | `HTML · CSS` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/EagleSpace-404-Pages?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
 
 </details>
 
@@ -302,18 +302,18 @@ I'm open to **research collaborations** in AI, cybersecurity, networking, quantu
 <summary><b>🛡️ امنیت سایبری و 🌐 شبکه</b></summary>
 <br/>
 
-| پروژه | کاربرد | فناوری |
-|---|---|---|
-| [Mini NIDS](https://github.com/HamidYaraliOfficial/Mini-NIDS-Network-Intrusion-Detection-System) | تشخیص نفوذ مبتنی بر امضا: حسگرها، ترافیک زنده و قوانین اسکن پورت، brute-force و flood | `Java · Swing` |
-| [IoT Sensor Integrity Kit](https://github.com/HamidYaraliOfficial/IoT-sensor-integrity-mentor-kit) | بسته‌ی آموزشی و پیاده‌سازی برای تشخیص دستکاری داده‌ی حسگرهای IoT | `Python` |
-| [NetGuard360](https://github.com/HamidYaraliOfficial/NetGuard360) | پایش لحظه‌ای شبکه، عیب‌یابی و ثبت رویداد | `Python · PyQt6` |
-| [PortScanner](https://github.com/HamidYaraliOfficial/PortScanner) | اسکنر پورت با تشخیص سرویس، banner grabbing و تاریخچه‌ی اسکن | `Python · PyQt6` |
-| [PortGuard](https://github.com/HamidYaraliOfficial/PortGuard) | تشخیص پورت‌های باز، تحلیل ترافیک و هشدار فعالیت مشکوک | `Python · Scapy` |
-| [Wi-Fi Network Monitor](https://github.com/HamidYaraliOfficial/Wi-Fi-Network-Monitor) | پایش لحظه‌ای شبکه‌ی Wi-Fi | `Python · PyQt6` |
-| [WiFiMapper](https://github.com/HamidYaraliOfficial/WiFiMapper) | اسکن Wi-Fi، نقشه‌ی حرارتی، بهینه‌سازی کانال و تشخیص تداخل | `Python · PyQt6` |
-| [BandwidthBuddy](https://github.com/HamidYaraliOfficial/BandwidthBuddy) | پایش و محدودسازی پهنای باند هر برنامه | `Python · PyQt6` |
-| [NetPing](https://github.com/HamidYaraliOfficial/NetPing) | پایش دسترس‌پذیری سرور، تأخیر، jitter و packet loss | `Python · PyQt6` |
-| [NetBridge](https://github.com/HamidYaraliOfficial/NetBridge) | مجموعه‌ی مدیریت شبکه: عیب‌یابی، بهینه‌سازی، شبیه‌سازی | `Python · PyQt6` |
+| پروژه | کاربرد | فناوری | ⭐ |
+|---|---|---|---|
+| [Mini NIDS](https://github.com/HamidYaraliOfficial/Mini-NIDS-Network-Intrusion-Detection-System) | تشخیص نفوذ مبتنی بر امضا: حسگرها، ترافیک زنده و قوانین اسکن پورت، brute-force و flood | `Java · Swing` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Mini-NIDS-Network-Intrusion-Detection-System?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [IoT Sensor Integrity Kit](https://github.com/HamidYaraliOfficial/IoT-sensor-integrity-mentor-kit) | بسته‌ی آموزشی و پیاده‌سازی برای تشخیص دستکاری داده‌ی حسگرهای IoT | `Python` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/IoT-sensor-integrity-mentor-kit?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [NetGuard360](https://github.com/HamidYaraliOfficial/NetGuard360) | پایش لحظه‌ای شبکه، عیب‌یابی و ثبت رویداد | `Python · PyQt6` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/NetGuard360?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [PortScanner](https://github.com/HamidYaraliOfficial/PortScanner) | اسکنر پورت با تشخیص سرویس، banner grabbing و تاریخچه‌ی اسکن | `Python · PyQt6` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/PortScanner?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [PortGuard](https://github.com/HamidYaraliOfficial/PortGuard) | تشخیص پورت‌های باز، تحلیل ترافیک و هشدار فعالیت مشکوک | `Python · Scapy` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/PortGuard?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Wi-Fi Network Monitor](https://github.com/HamidYaraliOfficial/Wi-Fi-Network-Monitor) | پایش لحظه‌ای شبکه‌ی Wi-Fi | `Python · PyQt6` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Wi-Fi-Network-Monitor?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [WiFiMapper](https://github.com/HamidYaraliOfficial/WiFiMapper) | اسکن Wi-Fi، نقشه‌ی حرارتی، بهینه‌سازی کانال و تشخیص تداخل | `Python · PyQt6` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/WiFiMapper?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [BandwidthBuddy](https://github.com/HamidYaraliOfficial/BandwidthBuddy) | پایش و محدودسازی پهنای باند هر برنامه | `Python · PyQt6` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/BandwidthBuddy?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [NetPing](https://github.com/HamidYaraliOfficial/NetPing) | پایش دسترس‌پذیری سرور، تأخیر، jitter و packet loss | `Python · PyQt6` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/NetPing?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [NetBridge](https://github.com/HamidYaraliOfficial/NetBridge) | مجموعه‌ی مدیریت شبکه: عیب‌یابی، بهینه‌سازی، شبیه‌سازی | `Python · PyQt6` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/NetBridge?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
 
 </details>
 
@@ -321,16 +321,16 @@ I'm open to **research collaborations** in AI, cybersecurity, networking, quantu
 <summary><b>🤖 هوش مصنوعی، پژوهش و بهره‌وری</b></summary>
 <br/>
 
-| پروژه | کاربرد | فناوری |
-|---|---|---|
-| [Portable AI Studio](https://github.com/HamidYaraliOfficial/Portable-AI-Studio) | استودیوی آفلاین برای Stable Diffusion، گفت‌وگو با LLM، Whisper و TTS | `JavaScript` |
-| [Open Dots](https://github.com/HamidYaraliOfficial/Open-Dots-Open-Source-Personal-AI-Agent-Workspace) | فضای کاری متن‌باز برای عامل هوش مصنوعی شخصی | `Python` |
-| [NEXUS](https://github.com/HamidYaraliOfficial/NEXUS-AI-Powered-Local-System-Command-Center) | مرکز فرمان سیستم، محلی و مبتنی بر هوش مصنوعی | `TypeScript` |
-| [Offline PDF AI Summarizer](https://github.com/HamidYaraliOfficial/Offline-PDF-AI-Summarizer-v0) | خلاصه‌سازی PDF با مدل محلی GGUF، بدون فضای ابری | `Python` |
-| [Academic Paper Finder](https://github.com/HamidYaraliOfficial/Academic-Paper-Finder-Downloader) | یافتن، راستی‌آزمایی و دانلود قانونی متن کامل مقالات | `Python` |
-| [ScholarBot](https://github.com/HamidYaraliOfficial/ScholarBot-bilingual-scientific-article-bot-for-Bale-v2) | ربات دوزبانه‌ی جست‌وجوی مقاله‌ی علمی | `Python` |
-| [ProjectSaz](https://github.com/HamidYaraliOfficial/ProjectSaz-Smart-Word-PDF-to-Microsoft-Project-MSPDI-XML-Converter) | تبدیل Word/PDF به Microsoft Project با WBS و پشتیبانی فارسی | `Python` |
-| [Task Manager](https://github.com/HamidYaraliOfficial/Task-Manager-Multilingual-Desktop-Task) | مدیر وظایف چندزبانه‌ی دسکتاپ با وظایف تکرارشونده | `Python · PyQt6 · SQLite` |
+| پروژه | کاربرد | فناوری | ⭐ |
+|---|---|---|---|
+| [Portable AI Studio](https://github.com/HamidYaraliOfficial/Portable-AI-Studio) | استودیوی آفلاین برای Stable Diffusion، گفت‌وگو با LLM، Whisper و TTS | `JavaScript` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Portable-AI-Studio?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Open Dots](https://github.com/HamidYaraliOfficial/Open-Dots-Open-Source-Personal-AI-Agent-Workspace) | فضای کاری متن‌باز برای عامل هوش مصنوعی شخصی | `Python` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Open-Dots-Open-Source-Personal-AI-Agent-Workspace?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [NEXUS](https://github.com/HamidYaraliOfficial/NEXUS-AI-Powered-Local-System-Command-Center) | مرکز فرمان سیستم، محلی و مبتنی بر هوش مصنوعی | `TypeScript` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/NEXUS-AI-Powered-Local-System-Command-Center?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Offline PDF AI Summarizer](https://github.com/HamidYaraliOfficial/Offline-PDF-AI-Summarizer-v0) | خلاصه‌سازی PDF با مدل محلی GGUF، بدون فضای ابری | `Python` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Offline-PDF-AI-Summarizer-v0?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Academic Paper Finder](https://github.com/HamidYaraliOfficial/Academic-Paper-Finder-Downloader) | یافتن، راستی‌آزمایی و دانلود قانونی متن کامل مقالات | `Python` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Academic-Paper-Finder-Downloader?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [ScholarBot](https://github.com/HamidYaraliOfficial/ScholarBot-bilingual-scientific-article-bot-for-Bale-v2) | ربات دوزبانه‌ی جست‌وجوی مقاله‌ی علمی | `Python` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/ScholarBot-bilingual-scientific-article-bot-for-Bale-v2?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [ProjectSaz](https://github.com/HamidYaraliOfficial/ProjectSaz-Smart-Word-PDF-to-Microsoft-Project-MSPDI-XML-Converter) | تبدیل Word/PDF به Microsoft Project با WBS و پشتیبانی فارسی | `Python` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/ProjectSaz-Smart-Word-PDF-to-Microsoft-Project-MSPDI-XML-Converter?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Task Manager](https://github.com/HamidYaraliOfficial/Task-Manager-Multilingual-Desktop-Task) | مدیر وظایف چندزبانه‌ی دسکتاپ با وظایف تکرارشونده | `Python · PyQt6 · SQLite` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Task-Manager-Multilingual-Desktop-Task?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
 
 </details>
 
@@ -338,19 +338,19 @@ I'm open to **research collaborations** in AI, cybersecurity, networking, quantu
 <summary><b>📱 اپلیکیشن اندروید، 🥽 واقعیت افزوده و 🎮 بازی</b></summary>
 <br/>
 
-| پروژه | کاربرد | فناوری |
-|---|---|---|
-| [VAULT BLUE](https://github.com/HamidYaraliOfficial/VAULT-BLUE) | مدیر رمز عبور و گاوصندوق رمزنگاری‌شده‌ی آفلاین | `Android` |
-| [File Master Blue](https://github.com/HamidYaraliOfficial/File-Master-Blue) | مدیر فایل آفلاین و حریم‌خصوصی‌محور | `Android` |
-| [QR Master Blue](https://github.com/HamidYaraliOfficial/QR-MASTER-BLUE-v1) | اسکنر و سازنده‌ی QR و بارکد آفلاین با بررسی امنیت لینک | `Python` |
-| [DakhloKharj](https://github.com/HamidYaraliOfficial/DakhloKharj) | مدیریت مالی شخصی آفلاین با اولویت فارسی | `Android` |
-| [KomakHamrah](https://github.com/HamidYaraliOfficial/KomakHamrah-) | راهنمای آفلاین کمک‌های اولیه و اورژانس: بدون مجوز و ردیاب | `Android` |
-| [Lumos AR](https://github.com/HamidYaraliOfficial/Lumos-AR) | جابه‌جایی نور بین لامپ‌ها با دست در Meta Quest 3 | `C++ · OpenXR` |
-| [Chistan](https://github.com/HamidYaraliOfficial/Chistan) | بازی جدول کلمات فارسی و انگلیسی | `JavaScript` |
-| [Iran Basketball Pro](https://github.com/HamidYaraliOfficial/Iran-Basketball-Pro-v0) | بسکتبال ۵ به ۵ آفلاین: لیگ، جام، دوران حرفه‌ای و مدیریت باشگاه | `JavaScript` |
-| [My Supermarket](https://github.com/HamidYaraliOfficial/My-Supermarket-play-v1) | شبیه‌ساز سه‌بعدی سوپرمارکت و مدیریت فروشگاه | `JavaScript` |
-| [Interactive Globe](https://github.com/HamidYaraliOfficial/Interactive-Globe-Earth) | کره‌ی زمین سه‌بعدی تعاملی با نقشه‌ی برجسته‌ی کشورها | `Three.js` |
-| [Storm Run](https://github.com/HamidYaraliOfficial/storm-run) | هدایت قایق ماهیگیری در طوفان شبانه، در مرورگر | `Three.js` |
+| پروژه | کاربرد | فناوری | ⭐ |
+|---|---|---|---|
+| [VAULT BLUE](https://github.com/HamidYaraliOfficial/VAULT-BLUE) | مدیر رمز عبور و گاوصندوق رمزنگاری‌شده‌ی آفلاین | `Android` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/VAULT-BLUE?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [File Master Blue](https://github.com/HamidYaraliOfficial/File-Master-Blue) | مدیر فایل آفلاین و حریم‌خصوصی‌محور | `Android` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/File-Master-Blue?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [QR Master Blue](https://github.com/HamidYaraliOfficial/QR-MASTER-BLUE-v1) | اسکنر و سازنده‌ی QR و بارکد آفلاین با بررسی امنیت لینک | `Python` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/QR-MASTER-BLUE-v1?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [DakhloKharj](https://github.com/HamidYaraliOfficial/DakhloKharj) | مدیریت مالی شخصی آفلاین با اولویت فارسی | `Android` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/DakhloKharj?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [KomakHamrah](https://github.com/HamidYaraliOfficial/KomakHamrah-) | راهنمای آفلاین کمک‌های اولیه و اورژانس: بدون مجوز و ردیاب | `Android` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/KomakHamrah-?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Lumos AR](https://github.com/HamidYaraliOfficial/Lumos-AR) | جابه‌جایی نور بین لامپ‌ها با دست در Meta Quest 3 | `C++ · OpenXR` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Lumos-AR?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Chistan](https://github.com/HamidYaraliOfficial/Chistan) | بازی جدول کلمات فارسی و انگلیسی | `JavaScript` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Chistan?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Iran Basketball Pro](https://github.com/HamidYaraliOfficial/Iran-Basketball-Pro-v0) | بسکتبال ۵ به ۵ آفلاین: لیگ، جام، دوران حرفه‌ای و مدیریت باشگاه | `JavaScript` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Iran-Basketball-Pro-v0?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [My Supermarket](https://github.com/HamidYaraliOfficial/My-Supermarket-play-v1) | شبیه‌ساز سه‌بعدی سوپرمارکت و مدیریت فروشگاه | `JavaScript` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/My-Supermarket-play-v1?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Interactive Globe](https://github.com/HamidYaraliOfficial/Interactive-Globe-Earth) | کره‌ی زمین سه‌بعدی تعاملی با نقشه‌ی برجسته‌ی کشورها | `Three.js` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Interactive-Globe-Earth?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Storm Run](https://github.com/HamidYaraliOfficial/storm-run) | هدایت قایق ماهیگیری در طوفان شبانه، در مرورگر | `Three.js` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/storm-run?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
 
 </details>
 
@@ -358,15 +358,15 @@ I'm open to **research collaborations** in AI, cybersecurity, networking, quantu
 <summary><b>💬 ربات‌ها و 🎨 رابط وب</b></summary>
 <br/>
 
-| پروژه | کاربرد | فناوری |
-|---|---|---|
-| [Telegram Bot Builder](https://github.com/HamidYaraliOfficial/Telegram-Bot-Builder) | ساخت و مدیریت ربات تلگرام از روی قالب، به چهار زبان | `Python` |
-| [Multilingual Channel Bot](https://github.com/HamidYaraliOfficial/Multilingual-Telegram-Bot-for-Channel-Management) | مدیریت چندزبانه‌ی کانال تلگرام | `PHP` |
-| [Bale Download Hub](https://github.com/HamidYaraliOfficial/BALE-DOWNLOAD-HUB) | دانلود ← راستی‌آزمایی ← انتشار در کانال بله ← پاک‌سازی | `Python` |
-| [3D Image Slider](https://github.com/HamidYaraliOfficial/3d-image-slider) | اسلایدر تصویر سه‌بعدی تعاملی | `JS · CSS` |
-| [World Map](https://github.com/HamidYaraliOfficial/World-Map) | نقشه‌ی تعاملی جهان (SVG) | `HTML · JS` |
-| [Iran Map](https://github.com/HamidYaraliOfficial/Iran-map) | نقشه‌ی تعاملی ایران (SVG) | `HTML · JS` |
-| [EagleSpace 404 Pages](https://github.com/HamidYaraliOfficial/EagleSpace-404-Pages) | مجموعه‌ای از صفحه‌های خلاقانه‌ی ۴۰۴ | `HTML · CSS` |
+| پروژه | کاربرد | فناوری | ⭐ |
+|---|---|---|---|
+| [Telegram Bot Builder](https://github.com/HamidYaraliOfficial/Telegram-Bot-Builder) | ساخت و مدیریت ربات تلگرام از روی قالب، به چهار زبان | `Python` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Telegram-Bot-Builder?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Multilingual Channel Bot](https://github.com/HamidYaraliOfficial/Multilingual-Telegram-Bot-for-Channel-Management) | مدیریت چندزبانه‌ی کانال تلگرام | `PHP` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Multilingual-Telegram-Bot-for-Channel-Management?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Bale Download Hub](https://github.com/HamidYaraliOfficial/BALE-DOWNLOAD-HUB) | دانلود ← راستی‌آزمایی ← انتشار در کانال بله ← پاک‌سازی | `Python` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/BALE-DOWNLOAD-HUB?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [3D Image Slider](https://github.com/HamidYaraliOfficial/3d-image-slider) | اسلایدر تصویر سه‌بعدی تعاملی | `JS · CSS` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/3d-image-slider?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [World Map](https://github.com/HamidYaraliOfficial/World-Map) | نقشه‌ی تعاملی جهان (SVG) | `HTML · JS` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/World-Map?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Iran Map](https://github.com/HamidYaraliOfficial/Iran-map) | نقشه‌ی تعاملی ایران (SVG) | `HTML · JS` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Iran-map?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [EagleSpace 404 Pages](https://github.com/HamidYaraliOfficial/EagleSpace-404-Pages) | مجموعه‌ای از صفحه‌های خلاقانه‌ی ۴۰۴ | `HTML · CSS` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/EagleSpace-404-Pages?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
 
 </details>
 
@@ -473,18 +473,18 @@ I'm open to **research collaborations** in AI, cybersecurity, networking, quantu
 <summary><b>🛡️ 网络安全与 🌐 网络</b></summary>
 <br/>
 
-| 项目 | 功能 | 技术栈 |
-|---|---|---|
-| [Mini NIDS](https://github.com/HamidYaraliOfficial/Mini-NIDS-Network-Intrusion-Detection-System) | 基于签名的入侵检测：传感器、实时流量及端口扫描/暴力破解/洪泛规则 | `Java · Swing` |
-| [IoT Sensor Integrity Kit](https://github.com/HamidYaraliOfficial/IoT-sensor-integrity-mentor-kit) | 用于检测 IoT 传感器数据篡改的培训与实现工具包 | `Python` |
-| [NetGuard360](https://github.com/HamidYaraliOfficial/NetGuard360) | 实时网络监控、诊断与日志 | `Python · PyQt6` |
-| [PortScanner](https://github.com/HamidYaraliOfficial/PortScanner) | 端口扫描器：服务识别、Banner 抓取与扫描历史 | `Python · PyQt6` |
-| [PortGuard](https://github.com/HamidYaraliOfficial/PortGuard) | 开放端口检测、流量分析与可疑活动告警 | `Python · Scapy` |
-| [Wi-Fi Network Monitor](https://github.com/HamidYaraliOfficial/Wi-Fi-Network-Monitor) | 实时 Wi-Fi 网络监控 | `Python · PyQt6` |
-| [WiFiMapper](https://github.com/HamidYaraliOfficial/WiFiMapper) | Wi-Fi 扫描、热力图、信道优化与干扰检测 | `Python · PyQt6` |
-| [BandwidthBuddy](https://github.com/HamidYaraliOfficial/BandwidthBuddy) | 按应用监控与限制带宽 | `Python · PyQt6` |
-| [NetPing](https://github.com/HamidYaraliOfficial/NetPing) | 服务器可用性、延迟、抖动与丢包跟踪 | `Python · PyQt6` |
-| [NetBridge](https://github.com/HamidYaraliOfficial/NetBridge) | 网络管理套件：诊断、优化、仿真 | `Python · PyQt6` |
+| 项目 | 功能 | 技术栈 | ⭐ |
+|---|---|---|---|
+| [Mini NIDS](https://github.com/HamidYaraliOfficial/Mini-NIDS-Network-Intrusion-Detection-System) | 基于签名的入侵检测：传感器、实时流量及端口扫描/暴力破解/洪泛规则 | `Java · Swing` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Mini-NIDS-Network-Intrusion-Detection-System?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [IoT Sensor Integrity Kit](https://github.com/HamidYaraliOfficial/IoT-sensor-integrity-mentor-kit) | 用于检测 IoT 传感器数据篡改的培训与实现工具包 | `Python` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/IoT-sensor-integrity-mentor-kit?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [NetGuard360](https://github.com/HamidYaraliOfficial/NetGuard360) | 实时网络监控、诊断与日志 | `Python · PyQt6` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/NetGuard360?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [PortScanner](https://github.com/HamidYaraliOfficial/PortScanner) | 端口扫描器：服务识别、Banner 抓取与扫描历史 | `Python · PyQt6` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/PortScanner?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [PortGuard](https://github.com/HamidYaraliOfficial/PortGuard) | 开放端口检测、流量分析与可疑活动告警 | `Python · Scapy` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/PortGuard?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Wi-Fi Network Monitor](https://github.com/HamidYaraliOfficial/Wi-Fi-Network-Monitor) | 实时 Wi-Fi 网络监控 | `Python · PyQt6` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Wi-Fi-Network-Monitor?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [WiFiMapper](https://github.com/HamidYaraliOfficial/WiFiMapper) | Wi-Fi 扫描、热力图、信道优化与干扰检测 | `Python · PyQt6` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/WiFiMapper?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [BandwidthBuddy](https://github.com/HamidYaraliOfficial/BandwidthBuddy) | 按应用监控与限制带宽 | `Python · PyQt6` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/BandwidthBuddy?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [NetPing](https://github.com/HamidYaraliOfficial/NetPing) | 服务器可用性、延迟、抖动与丢包跟踪 | `Python · PyQt6` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/NetPing?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [NetBridge](https://github.com/HamidYaraliOfficial/NetBridge) | 网络管理套件：诊断、优化、仿真 | `Python · PyQt6` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/NetBridge?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
 
 </details>
 
@@ -492,16 +492,16 @@ I'm open to **research collaborations** in AI, cybersecurity, networking, quantu
 <summary><b>🤖 人工智能、科研与效率</b></summary>
 <br/>
 
-| 项目 | 功能 | 技术栈 |
-|---|---|---|
-| [Portable AI Studio](https://github.com/HamidYaraliOfficial/Portable-AI-Studio) | 离线 AI 工作室：Stable Diffusion、LLM 对话、Whisper 与 TTS | `JavaScript` |
-| [Open Dots](https://github.com/HamidYaraliOfficial/Open-Dots-Open-Source-Personal-AI-Agent-Workspace) | 开源个人 AI 代理工作区 | `Python` |
-| [NEXUS](https://github.com/HamidYaraliOfficial/NEXUS-AI-Powered-Local-System-Command-Center) | AI 驱动、本地优先的系统指挥中心 | `TypeScript` |
-| [Offline PDF AI Summarizer](https://github.com/HamidYaraliOfficial/Offline-PDF-AI-Summarizer-v0) | 使用本地 GGUF 模型离线总结 PDF | `Python` |
-| [Academic Paper Finder](https://github.com/HamidYaraliOfficial/Academic-Paper-Finder-Downloader) | 查找、核验并合法下载参考文献全文 | `Python` |
-| [ScholarBot](https://github.com/HamidYaraliOfficial/ScholarBot-bilingual-scientific-article-bot-for-Bale-v2) | 双语学术文章检索机器人 | `Python` |
-| [ProjectSaz](https://github.com/HamidYaraliOfficial/ProjectSaz-Smart-Word-PDF-to-Microsoft-Project-MSPDI-XML-Converter) | Word/PDF → Microsoft Project（MSPDI XML），支持 WBS 与波斯语 | `Python` |
-| [Task Manager](https://github.com/HamidYaraliOfficial/Task-Manager-Multilingual-Desktop-Task) | 多语言桌面任务管理器，支持周期任务 | `Python · PyQt6 · SQLite` |
+| 项目 | 功能 | 技术栈 | ⭐ |
+|---|---|---|---|
+| [Portable AI Studio](https://github.com/HamidYaraliOfficial/Portable-AI-Studio) | 离线 AI 工作室：Stable Diffusion、LLM 对话、Whisper 与 TTS | `JavaScript` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Portable-AI-Studio?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Open Dots](https://github.com/HamidYaraliOfficial/Open-Dots-Open-Source-Personal-AI-Agent-Workspace) | 开源个人 AI 代理工作区 | `Python` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Open-Dots-Open-Source-Personal-AI-Agent-Workspace?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [NEXUS](https://github.com/HamidYaraliOfficial/NEXUS-AI-Powered-Local-System-Command-Center) | AI 驱动、本地优先的系统指挥中心 | `TypeScript` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/NEXUS-AI-Powered-Local-System-Command-Center?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Offline PDF AI Summarizer](https://github.com/HamidYaraliOfficial/Offline-PDF-AI-Summarizer-v0) | 使用本地 GGUF 模型离线总结 PDF | `Python` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Offline-PDF-AI-Summarizer-v0?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Academic Paper Finder](https://github.com/HamidYaraliOfficial/Academic-Paper-Finder-Downloader) | 查找、核验并合法下载参考文献全文 | `Python` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Academic-Paper-Finder-Downloader?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [ScholarBot](https://github.com/HamidYaraliOfficial/ScholarBot-bilingual-scientific-article-bot-for-Bale-v2) | 双语学术文章检索机器人 | `Python` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/ScholarBot-bilingual-scientific-article-bot-for-Bale-v2?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [ProjectSaz](https://github.com/HamidYaraliOfficial/ProjectSaz-Smart-Word-PDF-to-Microsoft-Project-MSPDI-XML-Converter) | Word/PDF → Microsoft Project（MSPDI XML），支持 WBS 与波斯语 | `Python` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/ProjectSaz-Smart-Word-PDF-to-Microsoft-Project-MSPDI-XML-Converter?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Task Manager](https://github.com/HamidYaraliOfficial/Task-Manager-Multilingual-Desktop-Task) | 多语言桌面任务管理器，支持周期任务 | `Python · PyQt6 · SQLite` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Task-Manager-Multilingual-Desktop-Task?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
 
 </details>
 
@@ -509,19 +509,19 @@ I'm open to **research collaborations** in AI, cybersecurity, networking, quantu
 <summary><b>📱 Android 应用、🥽 XR 与 🎮 游戏</b></summary>
 <br/>
 
-| 项目 | 功能 | 技术栈 |
-|---|---|---|
-| [VAULT BLUE](https://github.com/HamidYaraliOfficial/VAULT-BLUE) | 离线加密密码管理器与安全保险库 | `Android` |
-| [File Master Blue](https://github.com/HamidYaraliOfficial/File-Master-Blue) | 离线优先、隐私优先的文件管理器 | `Android` |
-| [QR Master Blue](https://github.com/HamidYaraliOfficial/QR-MASTER-BLUE-v1) | 离线二维码/条码扫描与生成，带链接安全检查 | `Python` |
-| [DakhloKharj](https://github.com/HamidYaraliOfficial/DakhloKharj) | 离线个人理财，波斯语/RTL 优先 | `Android` |
-| [KomakHamrah](https://github.com/HamidYaraliOfficial/KomakHamrah-) | 离线波斯语急救指南：无权限、无追踪 | `Android` |
-| [Lumos AR](https://github.com/HamidYaraliOfficial/Lumos-AR) | 在 Meta Quest 3 上用手在灯之间移动光 | `C++ · OpenXR` |
-| [Chistan](https://github.com/HamidYaraliOfficial/Chistan) | 波斯语与英语填字游戏 | `JavaScript` |
-| [Iran Basketball Pro](https://github.com/HamidYaraliOfficial/Iran-Basketball-Pro-v0) | 离线 5v5 篮球：联赛、杯赛、生涯与俱乐部管理 | `JavaScript` |
-| [My Supermarket](https://github.com/HamidYaraliOfficial/My-Supermarket-play-v1) | 3D 超市模拟与零售经营 | `JavaScript` |
-| [Interactive Globe](https://github.com/HamidYaraliOfficial/Interactive-Globe-Earth) | 可旋转 3D 地球仪与各国地形图 | `Three.js` |
-| [Storm Run](https://github.com/HamidYaraliOfficial/storm-run) | 在浏览器中驾驶渔船穿越夜间风暴 | `Three.js` |
+| 项目 | 功能 | 技术栈 | ⭐ |
+|---|---|---|---|
+| [VAULT BLUE](https://github.com/HamidYaraliOfficial/VAULT-BLUE) | 离线加密密码管理器与安全保险库 | `Android` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/VAULT-BLUE?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [File Master Blue](https://github.com/HamidYaraliOfficial/File-Master-Blue) | 离线优先、隐私优先的文件管理器 | `Android` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/File-Master-Blue?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [QR Master Blue](https://github.com/HamidYaraliOfficial/QR-MASTER-BLUE-v1) | 离线二维码/条码扫描与生成，带链接安全检查 | `Python` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/QR-MASTER-BLUE-v1?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [DakhloKharj](https://github.com/HamidYaraliOfficial/DakhloKharj) | 离线个人理财，波斯语/RTL 优先 | `Android` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/DakhloKharj?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [KomakHamrah](https://github.com/HamidYaraliOfficial/KomakHamrah-) | 离线波斯语急救指南：无权限、无追踪 | `Android` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/KomakHamrah-?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Lumos AR](https://github.com/HamidYaraliOfficial/Lumos-AR) | 在 Meta Quest 3 上用手在灯之间移动光 | `C++ · OpenXR` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Lumos-AR?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Chistan](https://github.com/HamidYaraliOfficial/Chistan) | 波斯语与英语填字游戏 | `JavaScript` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Chistan?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Iran Basketball Pro](https://github.com/HamidYaraliOfficial/Iran-Basketball-Pro-v0) | 离线 5v5 篮球：联赛、杯赛、生涯与俱乐部管理 | `JavaScript` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Iran-Basketball-Pro-v0?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [My Supermarket](https://github.com/HamidYaraliOfficial/My-Supermarket-play-v1) | 3D 超市模拟与零售经营 | `JavaScript` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/My-Supermarket-play-v1?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Interactive Globe](https://github.com/HamidYaraliOfficial/Interactive-Globe-Earth) | 可旋转 3D 地球仪与各国地形图 | `Three.js` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Interactive-Globe-Earth?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Storm Run](https://github.com/HamidYaraliOfficial/storm-run) | 在浏览器中驾驶渔船穿越夜间风暴 | `Three.js` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/storm-run?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
 
 </details>
 
@@ -529,15 +529,15 @@ I'm open to **research collaborations** in AI, cybersecurity, networking, quantu
 <summary><b>💬 机器人与 🎨 Web UI</b></summary>
 <br/>
 
-| 项目 | 功能 | 技术栈 |
-|---|---|---|
-| [Telegram Bot Builder](https://github.com/HamidYaraliOfficial/Telegram-Bot-Builder) | 用模板创建和管理 Telegram 机器人（四种语言） | `Python` |
-| [Multilingual Channel Bot](https://github.com/HamidYaraliOfficial/Multilingual-Telegram-Bot-for-Channel-Management) | 多语言 Telegram 频道管理 | `PHP` |
-| [Bale Download Hub](https://github.com/HamidYaraliOfficial/BALE-DOWNLOAD-HUB) | 下载 → 校验 → 发布到 Bale 频道 → 清理 | `Python` |
-| [3D Image Slider](https://github.com/HamidYaraliOfficial/3d-image-slider) | 交互式 3D 图片轮播 | `JS · CSS` |
-| [World Map](https://github.com/HamidYaraliOfficial/World-Map) | 交互式 SVG 世界地图 | `HTML · JS` |
-| [Iran Map](https://github.com/HamidYaraliOfficial/Iran-map) | 交互式 SVG 伊朗地图 | `HTML · JS` |
-| [EagleSpace 404 Pages](https://github.com/HamidYaraliOfficial/EagleSpace-404-Pages) | 创意 404 页面合集 | `HTML · CSS` |
+| 项目 | 功能 | 技术栈 | ⭐ |
+|---|---|---|---|
+| [Telegram Bot Builder](https://github.com/HamidYaraliOfficial/Telegram-Bot-Builder) | 用模板创建和管理 Telegram 机器人（四种语言） | `Python` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Telegram-Bot-Builder?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Multilingual Channel Bot](https://github.com/HamidYaraliOfficial/Multilingual-Telegram-Bot-for-Channel-Management) | 多语言 Telegram 频道管理 | `PHP` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Multilingual-Telegram-Bot-for-Channel-Management?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Bale Download Hub](https://github.com/HamidYaraliOfficial/BALE-DOWNLOAD-HUB) | 下载 → 校验 → 发布到 Bale 频道 → 清理 | `Python` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/BALE-DOWNLOAD-HUB?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [3D Image Slider](https://github.com/HamidYaraliOfficial/3d-image-slider) | 交互式 3D 图片轮播 | `JS · CSS` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/3d-image-slider?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [World Map](https://github.com/HamidYaraliOfficial/World-Map) | 交互式 SVG 世界地图 | `HTML · JS` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/World-Map?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Iran Map](https://github.com/HamidYaraliOfficial/Iran-map) | 交互式 SVG 伊朗地图 | `HTML · JS` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Iran-map?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [EagleSpace 404 Pages](https://github.com/HamidYaraliOfficial/EagleSpace-404-Pages) | 创意 404 页面合集 | `HTML · CSS` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/EagleSpace-404-Pages?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
 
 </details>
 
@@ -644,18 +644,18 @@ Self-hosted бот, отслеживающий ленты по безопасн�
 <summary><b>🛡️ Кибербезопасность и 🌐 сети</b></summary>
 <br/>
 
-| Проект | Описание | Стек |
-|---|---|---|
-| [Mini NIDS](https://github.com/HamidYaraliOfficial/Mini-NIDS-Network-Intrusion-Detection-System) | Сигнатурное обнаружение вторжений: сенсоры, живой трафик, правила на сканирование портов, брутфорс и флуд | `Java · Swing` |
-| [IoT Sensor Integrity Kit](https://github.com/HamidYaraliOfficial/IoT-sensor-integrity-mentor-kit) | Учебный и практический набор для обнаружения подмены данных IoT-датчиков | `Python` |
-| [NetGuard360](https://github.com/HamidYaraliOfficial/NetGuard360) | Мониторинг сети в реальном времени, диагностика и журналирование | `Python · PyQt6` |
-| [PortScanner](https://github.com/HamidYaraliOfficial/PortScanner) | Сканер портов с определением сервисов, захватом баннеров и историей | `Python · PyQt6` |
-| [PortGuard](https://github.com/HamidYaraliOfficial/PortGuard) | Обнаружение открытых портов, анализ трафика и оповещения о подозрительной активности | `Python · Scapy` |
-| [Wi-Fi Network Monitor](https://github.com/HamidYaraliOfficial/Wi-Fi-Network-Monitor) | Мониторинг Wi-Fi сети в реальном времени | `Python · PyQt6` |
-| [WiFiMapper](https://github.com/HamidYaraliOfficial/WiFiMapper) | Сканирование Wi-Fi, тепловые карты, оптимизация каналов и поиск помех | `Python · PyQt6` |
-| [BandwidthBuddy](https://github.com/HamidYaraliOfficial/BandwidthBuddy) | Мониторинг и ограничение трафика по приложениям | `Python · PyQt6` |
-| [NetPing](https://github.com/HamidYaraliOfficial/NetPing) | Отслеживание доступности серверов, задержки, джиттера и потерь пакетов | `Python · PyQt6` |
-| [NetBridge](https://github.com/HamidYaraliOfficial/NetBridge) | Набор для управления сетью: диагностика, оптимизация, моделирование | `Python · PyQt6` |
+| Проект | Описание | Стек | ⭐ |
+|---|---|---|---|
+| [Mini NIDS](https://github.com/HamidYaraliOfficial/Mini-NIDS-Network-Intrusion-Detection-System) | Сигнатурное обнаружение вторжений: сенсоры, живой трафик, правила на сканирование портов, брутфорс и флуд | `Java · Swing` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Mini-NIDS-Network-Intrusion-Detection-System?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [IoT Sensor Integrity Kit](https://github.com/HamidYaraliOfficial/IoT-sensor-integrity-mentor-kit) | Учебный и практический набор для обнаружения подмены данных IoT-датчиков | `Python` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/IoT-sensor-integrity-mentor-kit?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [NetGuard360](https://github.com/HamidYaraliOfficial/NetGuard360) | Мониторинг сети в реальном времени, диагностика и журналирование | `Python · PyQt6` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/NetGuard360?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [PortScanner](https://github.com/HamidYaraliOfficial/PortScanner) | Сканер портов с определением сервисов, захватом баннеров и историей | `Python · PyQt6` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/PortScanner?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [PortGuard](https://github.com/HamidYaraliOfficial/PortGuard) | Обнаружение открытых портов, анализ трафика и оповещения о подозрительной активности | `Python · Scapy` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/PortGuard?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Wi-Fi Network Monitor](https://github.com/HamidYaraliOfficial/Wi-Fi-Network-Monitor) | Мониторинг Wi-Fi сети в реальном времени | `Python · PyQt6` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Wi-Fi-Network-Monitor?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [WiFiMapper](https://github.com/HamidYaraliOfficial/WiFiMapper) | Сканирование Wi-Fi, тепловые карты, оптимизация каналов и поиск помех | `Python · PyQt6` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/WiFiMapper?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [BandwidthBuddy](https://github.com/HamidYaraliOfficial/BandwidthBuddy) | Мониторинг и ограничение трафика по приложениям | `Python · PyQt6` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/BandwidthBuddy?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [NetPing](https://github.com/HamidYaraliOfficial/NetPing) | Отслеживание доступности серверов, задержки, джиттера и потерь пакетов | `Python · PyQt6` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/NetPing?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [NetBridge](https://github.com/HamidYaraliOfficial/NetBridge) | Набор для управления сетью: диагностика, оптимизация, моделирование | `Python · PyQt6` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/NetBridge?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
 
 </details>
 
@@ -663,16 +663,16 @@ Self-hosted бот, отслеживающий ленты по безопасн�
 <summary><b>🤖 ИИ, наука и продуктивность</b></summary>
 <br/>
 
-| Проект | Описание | Стек |
-|---|---|---|
-| [Portable AI Studio](https://github.com/HamidYaraliOfficial/Portable-AI-Studio) | Офлайн-студия: Stable Diffusion, чат с LLM, Whisper и TTS | `JavaScript` |
-| [Open Dots](https://github.com/HamidYaraliOfficial/Open-Dots-Open-Source-Personal-AI-Agent-Workspace) | Открытое рабочее пространство для персонального ИИ-агента | `Python` |
-| [NEXUS](https://github.com/HamidYaraliOfficial/NEXUS-AI-Powered-Local-System-Command-Center) | Локальный центр управления системой на базе ИИ | `TypeScript` |
-| [Offline PDF AI Summarizer](https://github.com/HamidYaraliOfficial/Offline-PDF-AI-Summarizer-v0) | Резюмирование PDF локальной GGUF-моделью без облака | `Python` |
-| [Academic Paper Finder](https://github.com/HamidYaraliOfficial/Academic-Paper-Finder-Downloader) | Поиск, проверка и легальная загрузка полных текстов статей | `Python` |
-| [ScholarBot](https://github.com/HamidYaraliOfficial/ScholarBot-bilingual-scientific-article-bot-for-Bale-v2) | Двуязычный бот для поиска научных статей | `Python` |
-| [ProjectSaz](https://github.com/HamidYaraliOfficial/ProjectSaz-Smart-Word-PDF-to-Microsoft-Project-MSPDI-XML-Converter) | Word/PDF → Microsoft Project (MSPDI XML) с WBS и поддержкой персидского | `Python` |
-| [Task Manager](https://github.com/HamidYaraliOfficial/Task-Manager-Multilingual-Desktop-Task) | Многоязычный менеджер задач с повторяющимися задачами | `Python · PyQt6 · SQLite` |
+| Проект | Описание | Стек | ⭐ |
+|---|---|---|---|
+| [Portable AI Studio](https://github.com/HamidYaraliOfficial/Portable-AI-Studio) | Офлайн-студия: Stable Diffusion, чат с LLM, Whisper и TTS | `JavaScript` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Portable-AI-Studio?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Open Dots](https://github.com/HamidYaraliOfficial/Open-Dots-Open-Source-Personal-AI-Agent-Workspace) | Открытое рабочее пространство для персонального ИИ-агента | `Python` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Open-Dots-Open-Source-Personal-AI-Agent-Workspace?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [NEXUS](https://github.com/HamidYaraliOfficial/NEXUS-AI-Powered-Local-System-Command-Center) | Локальный центр управления системой на базе ИИ | `TypeScript` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/NEXUS-AI-Powered-Local-System-Command-Center?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Offline PDF AI Summarizer](https://github.com/HamidYaraliOfficial/Offline-PDF-AI-Summarizer-v0) | Резюмирование PDF локальной GGUF-моделью без облака | `Python` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Offline-PDF-AI-Summarizer-v0?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Academic Paper Finder](https://github.com/HamidYaraliOfficial/Academic-Paper-Finder-Downloader) | Поиск, проверка и легальная загрузка полных текстов статей | `Python` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Academic-Paper-Finder-Downloader?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [ScholarBot](https://github.com/HamidYaraliOfficial/ScholarBot-bilingual-scientific-article-bot-for-Bale-v2) | Двуязычный бот для поиска научных статей | `Python` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/ScholarBot-bilingual-scientific-article-bot-for-Bale-v2?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [ProjectSaz](https://github.com/HamidYaraliOfficial/ProjectSaz-Smart-Word-PDF-to-Microsoft-Project-MSPDI-XML-Converter) | Word/PDF → Microsoft Project (MSPDI XML) с WBS и поддержкой персидского | `Python` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/ProjectSaz-Smart-Word-PDF-to-Microsoft-Project-MSPDI-XML-Converter?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Task Manager](https://github.com/HamidYaraliOfficial/Task-Manager-Multilingual-Desktop-Task) | Многоязычный менеджер задач с повторяющимися задачами | `Python · PyQt6 · SQLite` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Task-Manager-Multilingual-Desktop-Task?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
 
 </details>
 
@@ -680,19 +680,19 @@ Self-hosted бот, отслеживающий ленты по безопасн�
 <summary><b>📱 Android-приложения, 🥽 XR и 🎮 игры</b></summary>
 <br/>
 
-| Проект | Описание | Стек |
-|---|---|---|
-| [VAULT BLUE](https://github.com/HamidYaraliOfficial/VAULT-BLUE) | Офлайн-менеджер паролей и зашифрованное хранилище | `Android` |
-| [File Master Blue](https://github.com/HamidYaraliOfficial/File-Master-Blue) | Файловый менеджер: офлайн и приватность прежде всего | `Android` |
-| [QR Master Blue](https://github.com/HamidYaraliOfficial/QR-MASTER-BLUE-v1) | Офлайн-сканер и генератор QR и штрихкодов с проверкой ссылок | `Python` |
-| [DakhloKharj](https://github.com/HamidYaraliOfficial/DakhloKharj) | Офлайн-учёт личных финансов, персидский/RTL | `Android` |
-| [KomakHamrah](https://github.com/HamidYaraliOfficial/KomakHamrah-) | Офлайн-справочник первой помощи: без разрешений и трекеров | `Android` |
-| [Lumos AR](https://github.com/HamidYaraliOfficial/Lumos-AR) | Перенос света между лампами руками в Meta Quest 3 | `C++ · OpenXR` |
-| [Chistan](https://github.com/HamidYaraliOfficial/Chistan) | Кроссворд на персидском и английском | `JavaScript` |
-| [Iran Basketball Pro](https://github.com/HamidYaraliOfficial/Iran-Basketball-Pro-v0) | Офлайн-баскетбол 5×5: лига, кубок, карьера, управление клубом | `JavaScript` |
-| [My Supermarket](https://github.com/HamidYaraliOfficial/My-Supermarket-play-v1) | 3D-симулятор супермаркета и торговый тайкун | `JavaScript` |
-| [Interactive Globe](https://github.com/HamidYaraliOfficial/Interactive-Globe-Earth) | Вращаемый 3D-глобус с рельефными картами стран | `Three.js` |
-| [Storm Run](https://github.com/HamidYaraliOfficial/storm-run) | Проведите рыбацкую лодку сквозь ночной шторм в браузере | `Three.js` |
+| Проект | Описание | Стек | ⭐ |
+|---|---|---|---|
+| [VAULT BLUE](https://github.com/HamidYaraliOfficial/VAULT-BLUE) | Офлайн-менеджер паролей и зашифрованное хранилище | `Android` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/VAULT-BLUE?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [File Master Blue](https://github.com/HamidYaraliOfficial/File-Master-Blue) | Файловый менеджер: офлайн и приватность прежде всего | `Android` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/File-Master-Blue?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [QR Master Blue](https://github.com/HamidYaraliOfficial/QR-MASTER-BLUE-v1) | Офлайн-сканер и генератор QR и штрихкодов с проверкой ссылок | `Python` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/QR-MASTER-BLUE-v1?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [DakhloKharj](https://github.com/HamidYaraliOfficial/DakhloKharj) | Офлайн-учёт личных финансов, персидский/RTL | `Android` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/DakhloKharj?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [KomakHamrah](https://github.com/HamidYaraliOfficial/KomakHamrah-) | Офлайн-справочник первой помощи: без разрешений и трекеров | `Android` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/KomakHamrah-?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Lumos AR](https://github.com/HamidYaraliOfficial/Lumos-AR) | Перенос света между лампами руками в Meta Quest 3 | `C++ · OpenXR` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Lumos-AR?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Chistan](https://github.com/HamidYaraliOfficial/Chistan) | Кроссворд на персидском и английском | `JavaScript` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Chistan?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Iran Basketball Pro](https://github.com/HamidYaraliOfficial/Iran-Basketball-Pro-v0) | Офлайн-баскетбол 5×5: лига, кубок, карьера, управление клубом | `JavaScript` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Iran-Basketball-Pro-v0?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [My Supermarket](https://github.com/HamidYaraliOfficial/My-Supermarket-play-v1) | 3D-симулятор супермаркета и торговый тайкун | `JavaScript` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/My-Supermarket-play-v1?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Interactive Globe](https://github.com/HamidYaraliOfficial/Interactive-Globe-Earth) | Вращаемый 3D-глобус с рельефными картами стран | `Three.js` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Interactive-Globe-Earth?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Storm Run](https://github.com/HamidYaraliOfficial/storm-run) | Проведите рыбацкую лодку сквозь ночной шторм в браузере | `Three.js` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/storm-run?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
 
 </details>
 
@@ -700,15 +700,15 @@ Self-hosted бот, отслеживающий ленты по безопасн�
 <summary><b>💬 Боты и 🎨 веб-интерфейсы</b></summary>
 <br/>
 
-| Проект | Описание | Стек |
-|---|---|---|
-| [Telegram Bot Builder](https://github.com/HamidYaraliOfficial/Telegram-Bot-Builder) | Создание и управление Telegram-ботами по шаблонам, 4 языка | `Python` |
-| [Multilingual Channel Bot](https://github.com/HamidYaraliOfficial/Multilingual-Telegram-Bot-for-Channel-Management) | Многоязычное управление Telegram-каналом | `PHP` |
-| [Bale Download Hub](https://github.com/HamidYaraliOfficial/BALE-DOWNLOAD-HUB) | Загрузка → проверка → публикация в канал Bale → очистка | `Python` |
-| [3D Image Slider](https://github.com/HamidYaraliOfficial/3d-image-slider) | Интерактивный 3D-слайдер изображений | `JS · CSS` |
-| [World Map](https://github.com/HamidYaraliOfficial/World-Map) | Интерактивная SVG-карта мира | `HTML · JS` |
-| [Iran Map](https://github.com/HamidYaraliOfficial/Iran-map) | Интерактивная SVG-карта Ирана | `HTML · JS` |
-| [EagleSpace 404 Pages](https://github.com/HamidYaraliOfficial/EagleSpace-404-Pages) | Коллекция креативных 404-страниц | `HTML · CSS` |
+| Проект | Описание | Стек | ⭐ |
+|---|---|---|---|
+| [Telegram Bot Builder](https://github.com/HamidYaraliOfficial/Telegram-Bot-Builder) | Создание и управление Telegram-ботами по шаблонам, 4 языка | `Python` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Telegram-Bot-Builder?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Multilingual Channel Bot](https://github.com/HamidYaraliOfficial/Multilingual-Telegram-Bot-for-Channel-Management) | Многоязычное управление Telegram-каналом | `PHP` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Multilingual-Telegram-Bot-for-Channel-Management?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Bale Download Hub](https://github.com/HamidYaraliOfficial/BALE-DOWNLOAD-HUB) | Загрузка → проверка → публикация в канал Bale → очистка | `Python` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/BALE-DOWNLOAD-HUB?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [3D Image Slider](https://github.com/HamidYaraliOfficial/3d-image-slider) | Интерактивный 3D-слайдер изображений | `JS · CSS` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/3d-image-slider?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [World Map](https://github.com/HamidYaraliOfficial/World-Map) | Интерактивная SVG-карта мира | `HTML · JS` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/World-Map?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [Iran Map](https://github.com/HamidYaraliOfficial/Iran-map) | Интерактивная SVG-карта Ирана | `HTML · JS` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/Iran-map?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
+| [EagleSpace 404 Pages](https://github.com/HamidYaraliOfficial/EagleSpace-404-Pages) | Коллекция креативных 404-страниц | `HTML · CSS` | <img src="https://img.shields.io/github/stars/HamidYaraliOfficial/EagleSpace-404-Pages?style=flat-square&label=&color=2563EB&labelColor=1E293B" alt="stars"/> |
 
 </details>
 
@@ -917,14 +917,7 @@ Self-hosted бот, отслеживающий ленты по безопасн�
 <p align="center"><sub>Updated automatically · به‌روزرسانی خودکار · 自动更新 · Обновляется автоматически</sub></p>
 
 <!-- RECENT:START -->
-| Repository | Description | Language | Stars | Updated |
-|---|---|---|---|---|
-| [IoT-sensor-integrity-mentor-kit](https://github.com/HamidYaraliOfficial/IoT-sensor-integrity-mentor-kit) | Comprehensive Persian mentor training and practical implementation toolkit for intelligent IoT sensor data… | `Python` | ⭐ 0 | 2026-12-20 |
-| [DOC-MASTER-BLUE-1.0.0-](https://github.com/HamidYaraliOfficial/DOC-MASTER-BLUE-1.0.0-) | DOC MASTER BLUE 1.0.0  — | `JavaScript` | ⭐ 0 | 2026-12-20 |
-| [Lumos-AR](https://github.com/HamidYaraliOfficial/Lumos-AR) | Move light between lamps with your hands on Meta Quest 3. Built with OpenXR, C++ and Java. Includes simulat… | `C++` | ⭐ 2 | 2026-12-19 |
-| [FARMING-WORLD-3D](https://github.com/HamidYaraliOfficial/FARMING-WORLD-3D) | FARMING WORLD 3D | `JavaScript` | ⭐ 0 | 2026-12-19 |
-| [FarmingWorld3D-v1](https://github.com/HamidYaraliOfficial/FarmingWorld3D-v1) | FarmingWorld3D-1.0.0 | `JavaScript` | ⭐ 0 | 2026-12-19 |
-| [QR-MASTER-BLUE](https://github.com/HamidYaraliOfficial/QR-MASTER-BLUE) | Scan. Create. Manage. Stay safe. · اسکن کن، بساز، مدیریت کن، ایمن بمان. | `Python` | ⭐ 0 | 2026-12-18 |
+
 <!-- RECENT:END -->
 
 <img src="https://raw.githubusercontent.com/HamidYaraliOfficial/HamidYaraliOfficial/main/assets/divider.svg" width="100%" alt=""/>
