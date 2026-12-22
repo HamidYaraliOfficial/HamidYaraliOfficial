@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/HamidYaraliOfficial/HamidYaraliOfficial/main/assets/banner.svg?v=75a1af53" width="100%" alt="Hamid Yarali — Researcher &amp; Engineer"/>
+<img src="https://raw.githubusercontent.com/HamidYaraliOfficial/HamidYaraliOfficial/main/assets/banner.svg?v=8b68bb73" width="100%" alt="Hamid Yarali — Researcher &amp; Engineer"/>
 
 <a href="https://github.com/HamidYaraliOfficial"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=900&color=60A5FA&center=true&vCenter=true&width=760&height=46&lines=%F0%9F%A6%85%20Researcher%20%26%20engineer%20%E2%80%94%20AI%2C%20security%2C%20quantum;Hybrid%20ML%2FDL%20for%20DDoS%20detection%20in%20SDN-IoT-Cloud;Quantum%20computing%20%26%20post-quantum%20security;Electrical%20%26%20mechanical%20engineering%20research;Offline-first%2C%20privacy-first%20software" alt="typing"/></a>
 
@@ -12,12 +12,12 @@
   <a href="https://www.instagram.com/hamidyaraliofficial"><img src="https://img.shields.io/badge/Instagram-hamidyaraliofficial-2563EB?style=for-the-badge&logo=instagram&logoColor=white&labelColor=1E293B" alt="Instagram"/></a>
 </p>
 <p>
-  <a href="https://github.com/HamidYaraliOfficial?tab=followers"><img src="https://img.shields.io/github/followers/HamidYaraliOfficial?label=Followers&style=for-the-badge&logo=github&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=300&v=75a1af53" alt="Followers"/></a>
-  <a href="https://github.com/HamidYaraliOfficial?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FHamidYaraliOfficial%2FHamidYaraliOfficial%2Fmain%2Fstats.json&query=%24.repos&label=Public%20repos&style=for-the-badge&logo=github&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=300&v=75a1af53" alt="Public repos"/></a>
-  <a href="https://github.com/HamidYaraliOfficial?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/HamidYaraliOfficial?label=Total%20stars&style=for-the-badge&logo=githubsponsors&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=300&v=75a1af53" alt="Total stars"/></a>
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FHamidYaraliOfficial%2FHamidYaraliOfficial%2Fmain%2Fstats.json&query=%24.forks&label=Forks&style=for-the-badge&logo=git&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=300&v=75a1af53" alt="Forks"/>
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FHamidYaraliOfficial%2FHamidYaraliOfficial%2Fmain%2Fstats.json&query=%24.contributions&label=Contributions%20%281y%29&style=for-the-badge&logo=github&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=300&v=75a1af53" alt="Contributions (1y)"/>
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FHamidYaraliOfficial%2FHamidYaraliOfficial%2Fmain%2Fstats.json&query=%24.languages&label=Languages&style=for-the-badge&logo=codeforces&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=300&v=75a1af53" alt="Languages"/>
+  <a href="https://github.com/HamidYaraliOfficial?tab=followers"><img src="https://img.shields.io/github/followers/HamidYaraliOfficial?label=Followers&style=for-the-badge&logo=github&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=300&v=8b68bb73" alt="Followers"/></a>
+  <a href="https://github.com/HamidYaraliOfficial?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FHamidYaraliOfficial%2FHamidYaraliOfficial%2Fmain%2Fstats.json&query=%24.repos&label=Public%20repos&style=for-the-badge&logo=github&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=300&v=8b68bb73" alt="Public repos"/></a>
+  <a href="https://github.com/HamidYaraliOfficial?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/HamidYaraliOfficial?label=Total%20stars&style=for-the-badge&logo=githubsponsors&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=300&v=8b68bb73" alt="Total stars"/></a>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FHamidYaraliOfficial%2FHamidYaraliOfficial%2Fmain%2Fstats.json&query=%24.forks&label=Forks&style=for-the-badge&logo=git&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=300&v=8b68bb73" alt="Forks"/>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FHamidYaraliOfficial%2FHamidYaraliOfficial%2Fmain%2Fstats.json&query=%24.contributions&label=Contributions%20%281y%29&style=for-the-badge&logo=github&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=300&v=8b68bb73" alt="Contributions (1y)"/>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FHamidYaraliOfficial%2FHamidYaraliOfficial%2Fmain%2Fstats.json&query=%24.languages&label=Languages&style=for-the-badge&logo=codeforces&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=300&v=8b68bb73" alt="Languages"/>
   <img src="https://komarev.com/ghpvc/?username=HamidYaraliOfficial&label=Profile%20views&color=2563EB&style=for-the-badge&abbreviated=true" alt="views"/>
 </p>
 
@@ -919,7 +919,7 @@ Self-hosted бот, отслеживающий ленты по безопасн�
 <!-- RECENT:START -->
 | Repository | Description | Language | Stars | Updated |
 |---|---|---|---|---|
-| [IoT-sensor-integrity-mentor-kit](https://github.com/HamidYaraliOfficial/IoT-sensor-integrity-mentor-kit) | Comprehensive Persian mentor training and practical implementation toolkit for intelligent IoT sensor data… | `Python` | ⭐ 0 | 2026-12-21 |
+| [IoT-sensor-integrity-mentor-kit](https://github.com/HamidYaraliOfficial/IoT-sensor-integrity-mentor-kit) | Comprehensive Persian mentor training and practical implementation toolkit for intelligent IoT sensor data… | `Python` | ⭐ 0 | 2026-12-22 |
 | [Life-Organizer-](https://github.com/HamidYaraliOfficial/Life-Organizer-) | Plan • Organize • Achieve — an offline, private life-planning app for Android.برنامه‌ریزی • سازمان‌دهی • مو… | `JavaScript` | ⭐ 0 | 2026-12-21 |
 | [Life-Organizer-v1.0.0-versionCode-10000-](https://github.com/HamidYaraliOfficial/Life-Organizer-v1.0.0-versionCode-10000-) | Life Organizer · سازمان‌دهنده زندگی — v1.0.0 (versionCode 10000) | `JavaScript` | ⭐ 0 | 2026-12-21 |
 | [achievements-playground](https://github.com/HamidYaraliOfficial/achievements-playground) | Sandbox for GitHub workflow practice (PRs, issues, reviews) | `—` | ⭐ 0 | 2026-12-21 |
