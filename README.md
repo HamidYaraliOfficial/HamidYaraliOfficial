@@ -10,6 +10,7 @@
   <a href="https://t.me/HamidYaraliOfficial"><img src="https://img.shields.io/badge/Telegram-%40HamidYaraliOfficial-2563EB?style=for-the-badge&logo=telegram&logoColor=white&labelColor=1E293B" alt="Telegram"/></a>
   <a href="https://t.me/Hamid_Yarali"><img src="https://img.shields.io/badge/Telegram-%40Hamid__Yarali-2563EB?style=for-the-badge&logo=telegram&logoColor=white&labelColor=1E293B" alt="Telegram"/></a>
   <a href="https://www.instagram.com/hamidyaraliofficial"><img src="https://img.shields.io/badge/Instagram-hamidyaraliofficial-2563EB?style=for-the-badge&logo=instagram&logoColor=white&labelColor=1E293B" alt="Instagram"/></a>
+  <a href="https://orcid.org/0009-0003-2585-8193"><img src="https://img.shields.io/badge/ORCID-0009--0003--2585--8193-2563EB?style=for-the-badge&logo=orcid&logoColor=white&labelColor=1E293B" alt="ORCID"/></a>
 </p>
 <p>
   <a href="https://github.com/HamidYaraliOfficial?tab=followers"><img src="https://img.shields.io/github/followers/HamidYaraliOfficial?label=Followers&style=for-the-badge&logo=github&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=300&v=80cf4c3e" alt="Followers"/></a>
