@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/HamidYaraliOfficial/HamidYaraliOfficial/main/assets/banner.svg?v=57a946cf" width="100%" alt="Hamid Yarali — Researcher &amp; Engineer"/>
+<img src="https://raw.githubusercontent.com/HamidYaraliOfficial/HamidYaraliOfficial/main/assets/banner.svg?v=7f5737d3" width="100%" alt="Hamid Yarali — Researcher &amp; Engineer"/>
 
 <a href="https://github.com/HamidYaraliOfficial"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=900&color=60A5FA&center=true&vCenter=true&width=760&height=46&lines=%F0%9F%A6%85%20Researcher%20%26%20engineer%20%E2%80%94%20AI%2C%20security%2C%20quantum;Hybrid%20ML%2FDL%20for%20DDoS%20detection%20in%20SDN-IoT-Cloud;Quantum%20computing%20%26%20post-quantum%20security;Electrical%20%26%20mechanical%20engineering%20research;Offline-first%2C%20privacy-first%20software" alt="typing"/></a>
 
@@ -14,12 +14,12 @@
   <a href="https://scholar.google.com/citations?user=h-OA7mwAAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-Hamid%20Yarali-2563EB?style=for-the-badge&logo=googlescholar&logoColor=white&labelColor=1E293B" alt="Google Scholar"/></a>
 </p>
 <p>
-  <a href="https://github.com/HamidYaraliOfficial?tab=followers"><img src="https://img.shields.io/github/followers/HamidYaraliOfficial?label=Followers&style=for-the-badge&logo=github&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=300&v=57a946cf" alt="Followers"/></a>
-  <a href="https://github.com/HamidYaraliOfficial?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FHamidYaraliOfficial%2FHamidYaraliOfficial%2Fmain%2Fstats.json&query=%24.repos&label=Public%20repos&style=for-the-badge&logo=github&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=300&v=57a946cf" alt="Public repos"/></a>
-  <a href="https://github.com/HamidYaraliOfficial?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/HamidYaraliOfficial?label=Total%20stars&style=for-the-badge&logo=githubsponsors&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=300&v=57a946cf" alt="Total stars"/></a>
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FHamidYaraliOfficial%2FHamidYaraliOfficial%2Fmain%2Fstats.json&query=%24.forks&label=Forks&style=for-the-badge&logo=git&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=300&v=57a946cf" alt="Forks"/>
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FHamidYaraliOfficial%2FHamidYaraliOfficial%2Fmain%2Fstats.json&query=%24.contributions&label=Contributions%20%281y%29&style=for-the-badge&logo=github&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=300&v=57a946cf" alt="Contributions (1y)"/>
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FHamidYaraliOfficial%2FHamidYaraliOfficial%2Fmain%2Fstats.json&query=%24.languages&label=Languages&style=for-the-badge&logo=codeforces&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=300&v=57a946cf" alt="Languages"/>
+  <a href="https://github.com/HamidYaraliOfficial?tab=followers"><img src="https://img.shields.io/github/followers/HamidYaraliOfficial?label=Followers&style=for-the-badge&logo=github&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=300&v=7f5737d3" alt="Followers"/></a>
+  <a href="https://github.com/HamidYaraliOfficial?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FHamidYaraliOfficial%2FHamidYaraliOfficial%2Fmain%2Fstats.json&query=%24.repos&label=Public%20repos&style=for-the-badge&logo=github&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=300&v=7f5737d3" alt="Public repos"/></a>
+  <a href="https://github.com/HamidYaraliOfficial?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/HamidYaraliOfficial?label=Total%20stars&style=for-the-badge&logo=githubsponsors&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=300&v=7f5737d3" alt="Total stars"/></a>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FHamidYaraliOfficial%2FHamidYaraliOfficial%2Fmain%2Fstats.json&query=%24.forks&label=Forks&style=for-the-badge&logo=git&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=300&v=7f5737d3" alt="Forks"/>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FHamidYaraliOfficial%2FHamidYaraliOfficial%2Fmain%2Fstats.json&query=%24.contributions&label=Contributions%20%281y%29&style=for-the-badge&logo=github&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=300&v=7f5737d3" alt="Contributions (1y)"/>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FHamidYaraliOfficial%2FHamidYaraliOfficial%2Fmain%2Fstats.json&query=%24.languages&label=Languages&style=for-the-badge&logo=codeforces&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=300&v=7f5737d3" alt="Languages"/>
   <img src="https://komarev.com/ghpvc/?username=HamidYaraliOfficial&label=Profile%20views&color=2563EB&style=for-the-badge&abbreviated=true" alt="views"/>
 </p>
 
@@ -922,7 +922,7 @@ Self-hosted бот, отслеживающий ленты по безопасн�
 | Repository | Description | Language | Stars | Updated |
 |---|---|---|---|---|
 | [IoT-sensor-integrity-mentor-kit](https://github.com/HamidYaraliOfficial/IoT-sensor-integrity-mentor-kit) | Comprehensive Persian mentor training and practical implementation toolkit for intelligent IoT sensor data… | `Python` | ⭐ 0 | 2026-12-25 |
-| [NET-MASTER-BLUE-v1.0.0](https://github.com/HamidYaraliOfficial/NET-MASTER-BLUE-v1.0.0) | NET MASTER BLUE / نت مستر  v1.0.0 | `—` | ⭐ 0 | 2026-12-25 |
+| [NET-MASTER-BLUE-v1.0.0](https://github.com/HamidYaraliOfficial/NET-MASTER-BLUE-v1.0.0) | NET MASTER BLUE / نت مستر  v1.0.0 | `JavaScript` | ⭐ 0 | 2026-12-25 |
 | [achievements-playground](https://github.com/HamidYaraliOfficial/achievements-playground) | Sandbox for GitHub workflow practice (PRs, issues, reviews) | `—` | ⭐ 0 | 2026-12-25 |
 | [VAULT-BLUE-v0](https://github.com/HamidYaraliOfficial/VAULT-BLUE-v0) | An offline-first password manager and personal security vault for Android./مدیر رمز و گاوصندوق امنیتی شخصی… | `JavaScript` | ⭐ 0 | 2026-12-24 |
 | [VAULT-BLUE-v1.0.0](https://github.com/HamidYaraliOfficial/VAULT-BLUE-v1.0.0) | VAULT BLUE  /  گاوصندوق هوشمند رمزها و اطلاعات شخصی      v1.0.0 | `—` | ⭐ 0 | 2026-12-23 |
