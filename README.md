@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/HamidYaraliOfficial/HamidYaraliOfficial/main/assets/banner.svg?v=0da7c0a8" width="100%" alt="Hamid Yarali — Researcher &amp; Engineer"/>
+<img src="https://raw.githubusercontent.com/HamidYaraliOfficial/HamidYaraliOfficial/main/assets/banner.svg?v=0d4ece16" width="100%" alt="Hamid Yarali — Researcher &amp; Engineer"/>
 
 <a href="https://github.com/HamidYaraliOfficial"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=900&color=60A5FA&center=true&vCenter=true&width=760&height=46&lines=%F0%9F%A6%85%20Researcher%20%26%20engineer%20%E2%80%94%20AI%2C%20security%2C%20quantum;Hybrid%20ML%2FDL%20for%20DDoS%20detection%20in%20SDN-IoT-Cloud;Quantum%20computing%20%26%20post-quantum%20security;Electrical%20%26%20mechanical%20engineering%20research;Offline-first%2C%20privacy-first%20software" alt="typing"/></a>
 
@@ -14,12 +14,12 @@
   <a href="https://scholar.google.com/citations?user=h-OA7mwAAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-Hamid%20Yarali-2563EB?style=for-the-badge&logo=googlescholar&logoColor=white&labelColor=1E293B" alt="Google Scholar"/></a>
 </p>
 <p>
-  <a href="https://github.com/HamidYaraliOfficial?tab=followers"><img src="https://img.shields.io/github/followers/HamidYaraliOfficial?label=Followers&style=for-the-badge&logo=github&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=300&v=0da7c0a8" alt="Followers"/></a>
-  <a href="https://github.com/HamidYaraliOfficial?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FHamidYaraliOfficial%2FHamidYaraliOfficial%2Fmain%2Fstats.json&query=%24.repos&label=Public%20repos&style=for-the-badge&logo=github&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=300&v=0da7c0a8" alt="Public repos"/></a>
-  <a href="https://github.com/HamidYaraliOfficial?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/HamidYaraliOfficial?label=Total%20stars&style=for-the-badge&logo=githubsponsors&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=300&v=0da7c0a8" alt="Total stars"/></a>
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FHamidYaraliOfficial%2FHamidYaraliOfficial%2Fmain%2Fstats.json&query=%24.forks&label=Forks&style=for-the-badge&logo=git&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=300&v=0da7c0a8" alt="Forks"/>
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FHamidYaraliOfficial%2FHamidYaraliOfficial%2Fmain%2Fstats.json&query=%24.contributions&label=Contributions%20%281y%29&style=for-the-badge&logo=github&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=300&v=0da7c0a8" alt="Contributions (1y)"/>
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FHamidYaraliOfficial%2FHamidYaraliOfficial%2Fmain%2Fstats.json&query=%24.languages&label=Languages&style=for-the-badge&logo=codeforces&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=300&v=0da7c0a8" alt="Languages"/>
+  <a href="https://github.com/HamidYaraliOfficial?tab=followers"><img src="https://img.shields.io/github/followers/HamidYaraliOfficial?label=Followers&style=for-the-badge&logo=github&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=300&v=0d4ece16" alt="Followers"/></a>
+  <a href="https://github.com/HamidYaraliOfficial?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FHamidYaraliOfficial%2FHamidYaraliOfficial%2Fmain%2Fstats.json&query=%24.repos&label=Public%20repos&style=for-the-badge&logo=github&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=300&v=0d4ece16" alt="Public repos"/></a>
+  <a href="https://github.com/HamidYaraliOfficial?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/HamidYaraliOfficial?label=Total%20stars&style=for-the-badge&logo=githubsponsors&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=300&v=0d4ece16" alt="Total stars"/></a>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FHamidYaraliOfficial%2FHamidYaraliOfficial%2Fmain%2Fstats.json&query=%24.forks&label=Forks&style=for-the-badge&logo=git&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=300&v=0d4ece16" alt="Forks"/>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FHamidYaraliOfficial%2FHamidYaraliOfficial%2Fmain%2Fstats.json&query=%24.contributions&label=Contributions%20%281y%29&style=for-the-badge&logo=github&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=300&v=0d4ece16" alt="Contributions (1y)"/>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FHamidYaraliOfficial%2FHamidYaraliOfficial%2Fmain%2Fstats.json&query=%24.languages&label=Languages&style=for-the-badge&logo=codeforces&logoColor=white&color=2563EB&labelColor=1E293B&cacheSeconds=300&v=0d4ece16" alt="Languages"/>
   <img src="https://komarev.com/ghpvc/?username=HamidYaraliOfficial&label=Profile%20views&color=2563EB&style=for-the-badge&abbreviated=true" alt="views"/>
 </p>
 
@@ -921,12 +921,12 @@ Self-hosted бот, отслеживающий ленты по безопасн�
 <!-- RECENT:START -->
 | Repository | Description | Language | Stars | Updated |
 |---|---|---|---|---|
-| [NIK-RECON-EXPLOIT-SERVER](https://github.com/HamidYaraliOfficial/NIK-RECON-EXPLOIT-SERVER) | NIK Recon includes a legacy Flask dashboard and NIK Safe Audit, a standalone, low-impact network and web se… | `Python` | ⭐ 0 | 2026-12-29 |
+| [umber-finch-check](https://github.com/HamidYaraliOfficial/umber-finch-check) | Check whether Claude Desktop's hidden device check ran on your computer and whether it was installed | `Python` | ⭐ 2 | 2026-12-30 |
+| [NIK-RECON-EXPLOIT-SERVER](https://github.com/HamidYaraliOfficial/NIK-RECON-EXPLOIT-SERVER) | NIK Recon includes a legacy Flask dashboard and NIK Safe Audit, a standalone, low-impact network and web se… | `Python` | ⭐ 0 | 2026-12-30 |
+| [Empire-of-Nations-v1.1.0](https://github.com/HamidYaraliOfficial/Empire-of-Nations-v1.1.0) | Offline turn-based grand strategy for Android — 180 countries, 838 provinces, economy, trade, technology, a… | `JavaScript` | ⭐ 0 | 2026-12-30 |
+| [Empire-of-Nations-v1](https://github.com/HamidYaraliOfficial/Empire-of-Nations-v1) | Empire of Nations | `JavaScript` | ⭐ 0 | 2026-12-30 |
 | [DOC-MASTER-BLUE](https://github.com/HamidYaraliOfficial/DOC-MASTER-BLUE) | Smart Document Scanner & PDF Maker · اسکنر هوشمند اسناد و ساخت PDF | `JavaScript` | ⭐ 0 | 2026-12-29 |
 | [My-Health-Master-Version-1.0.0](https://github.com/HamidYaraliOfficial/My-Health-Master-Version-1.0.0) | Your personal health companion — offline, private, bilingual (English LTR / فارسی RTL) | `Python` | ⭐ 0 | 2026-12-28 |
-| [IoT-sensor-integrity-mentor-kit](https://github.com/HamidYaraliOfficial/IoT-sensor-integrity-mentor-kit) | Comprehensive Persian mentor training and practical implementation toolkit for intelligent IoT sensor data… | `Python` | ⭐ 0 | 2026-12-27 |
-| [MY-HEALTH-MASTER-Version-1.0.0-versionCode-10000-](https://github.com/HamidYaraliOfficial/MY-HEALTH-MASTER-Version-1.0.0-versionCode-10000-) | MY HEALTH MASTER — متن‌های استوری کافه‌بازار و مایکت / Store listing texts Package: com.hamidyarali.myhealt… | `Python` | ⭐ 0 | 2026-12-27 |
-| [USTM-1-Ultra-Small-Tsundere-Model-v1](https://github.com/HamidYaraliOfficial/USTM-1-Ultra-Small-Tsundere-Model-v1) | USTM-1 (Ultra Small Tsundere Model v1) is a 155,472-parameter conversational English tsundere chatbot train… | `C` | ⭐ 1 | 2026-12-26 |
 <!-- RECENT:END -->
 
 <img src="https://raw.githubusercontent.com/HamidYaraliOfficial/HamidYaraliOfficial/main/assets/divider.svg" width="100%" alt=""/>
